@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 2361
-[OVERALL], Throughput(ops/sec), 42354.934349851756
-[TOTAL_GCS_G1_Young_Generation], Count, 13
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 47
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.9906819144430326
+[OVERALL], RunTime(ms), 5279
+[OVERALL], Throughput(ops/sec), 18942.981625307824
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 59
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.1176359158931617
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 13
-[TOTAL_GC_TIME], Time(ms), 47
-[TOTAL_GC_TIME_%], Time(%), 1.9906819144430326
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 59
+[TOTAL_GC_TIME_%], Time(%), 1.1176359158931617
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 156.375
-[CLEANUP], MinLatency(us), 12
-[CLEANUP], MaxLatency(us), 1988
-[CLEANUP], 95thPercentileLatency(us), 86
-[CLEANUP], 99thPercentileLatency(us), 1988
+[CLEANUP], AverageLatency(us), 118.875
+[CLEANUP], MinLatency(us), 26
+[CLEANUP], MaxLatency(us), 769
+[CLEANUP], 95thPercentileLatency(us), 513
+[CLEANUP], 99thPercentileLatency(us), 769
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 358.48002
-[INSERT], MinLatency(us), 39
-[INSERT], MaxLatency(us), 9959
-[INSERT], 95thPercentileLatency(us), 646
-[INSERT], 99thPercentileLatency(us), 1645
+[INSERT], AverageLatency(us), 833.74672
+[INSERT], MinLatency(us), 216
+[INSERT], MaxLatency(us), 12559
+[INSERT], 95thPercentileLatency(us), 1085
+[INSERT], 99thPercentileLatency(us), 1339
 [INSERT], Return=OK, 100000

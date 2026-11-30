@@ -1,0 +1,2 @@
+FAILED OPS  cassandra 5n workload_custom rep7 INSERT Return=ERROR=1
+FAILED OPS  cassandra 5n workload_custom rep10 INSERT Return=ERROR=1

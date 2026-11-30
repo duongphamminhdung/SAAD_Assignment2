@@ -4,6 +4,7 @@ YCSB Client 0.17.0
 
 Loading workload...
 Starting test.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
@@ -20,28 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 41851
-[OVERALL], Throughput(ops/sec), 2389.4291653723926
-[TOTAL_GCS_G1_Young_Generation], Count, 37
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 89
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.21265919571814293
+[OVERALL], RunTime(ms), 72557
+[OVERALL], Throughput(ops/sec), 1378.2267734333007
+[TOTAL_GCS_G1_Young_Generation], Count, 14
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 108
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.1488484915307965
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 37
-[TOTAL_GC_TIME], Time(ms), 89
-[TOTAL_GC_TIME_%], Time(%), 0.21265919571814293
+[TOTAL_GCs], Count, 14
+[TOTAL_GC_TIME], Time(ms), 108
+[TOTAL_GC_TIME_%], Time(%), 0.1488484915307965
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 593.8125
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 9455
-[CLEANUP], 95thPercentileLatency(us), 30
-[CLEANUP], 99thPercentileLatency(us), 9455
+[CLEANUP], AverageLatency(us), 1024.9375
+[CLEANUP], MinLatency(us), 1
+[CLEANUP], MaxLatency(us), 16311
+[CLEANUP], 95thPercentileLatency(us), 55
+[CLEANUP], 99thPercentileLatency(us), 16311
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 6624.35194
-[INSERT], MinLatency(us), 956
-[INSERT], MaxLatency(us), 385791
-[INSERT], 95thPercentileLatency(us), 13639
-[INSERT], 99thPercentileLatency(us), 20591
+[INSERT], AverageLatency(us), 11482.06981
+[INSERT], MinLatency(us), 3000
+[INSERT], MaxLatency(us), 716799
+[INSERT], 95thPercentileLatency(us), 20991
+[INSERT], 99thPercentileLatency(us), 45599
 [INSERT], Return=OK, 100000

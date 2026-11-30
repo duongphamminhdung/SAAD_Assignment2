@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 3538
-[OVERALL], Throughput(ops/sec), 28264.55624646693
-[TOTAL_GCS_G1_Young_Generation], Count, 32
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 64
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.8089315997738835
+[OVERALL], RunTime(ms), 13826
+[OVERALL], Throughput(ops/sec), 7232.749891508752
+[TOTAL_GCS_G1_Young_Generation], Count, 18
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 151
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.0921452336178215
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 32
-[TOTAL_GC_TIME], Time(ms), 64
-[TOTAL_GC_TIME_%], Time(%), 1.8089315997738835
+[TOTAL_GCs], Count, 18
+[TOTAL_GC_TIME], Time(ms), 151
+[TOTAL_GC_TIME_%], Time(%), 1.0921452336178215
 [READ], Operations, 100000
-[READ], AverageLatency(us), 508.78356
-[READ], MinLatency(us), 50
-[READ], MaxLatency(us), 54495
-[READ], 95thPercentileLatency(us), 1301
-[READ], 99thPercentileLatency(us), 3023
+[READ], AverageLatency(us), 2117.43774
+[READ], MinLatency(us), 146
+[READ], MaxLatency(us), 103807
+[READ], 95thPercentileLatency(us), 1786
+[READ], 99thPercentileLatency(us), 73983
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 349.5
+[CLEANUP], AverageLatency(us), 658.9375
 [CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 5583
-[CLEANUP], 95thPercentileLatency(us), 6
-[CLEANUP], 99thPercentileLatency(us), 5583
+[CLEANUP], MaxLatency(us), 10503
+[CLEANUP], 95thPercentileLatency(us), 12
+[CLEANUP], 99thPercentileLatency(us), 10503

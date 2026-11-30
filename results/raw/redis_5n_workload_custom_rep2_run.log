@@ -1,0 +1,60 @@
+/opt/java/openjdk/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/redis-binding/lib/commons-pool2-2.4.2.jar:/ycsb/redis-binding/lib/jedis-2.9.0.jar:/ycsb/redis-binding/lib/redis-binding-0.17.0.jar site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /tp2-workloads/workload_custom -p redis.host=redis1 -p redis.port=6379 -p recordcount=100000 -p operationcount=100000 -threads 16
+Command line: -t -db site.ycsb.db.RedisClient -P /tp2-workloads/workload_custom -p redis.host=redis1 -p redis.port=6379 -p recordcount=100000 -p operationcount=100000 -threads 16
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+[OVERALL], RunTime(ms), 12219
+[OVERALL], Throughput(ops/sec), 8183.975775431704
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 66
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.5401424011784924
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 66
+[TOTAL_GC_TIME_%], Time(%), 0.5401424011784924
+[READ], Operations, 5917
+[READ], AverageLatency(us), 912.5619401723847
+[READ], MinLatency(us), 43
+[READ], MaxLatency(us), 45151
+[READ], 95thPercentileLatency(us), 1594
+[READ], 99thPercentileLatency(us), 8287
+[READ], Return=OK, 5917
+[CLEANUP], Operations, 16
+[CLEANUP], AverageLatency(us), 89.75
+[CLEANUP], MinLatency(us), 39
+[CLEANUP], MaxLatency(us), 608
+[CLEANUP], 95thPercentileLatency(us), 92
+[CLEANUP], 99thPercentileLatency(us), 608
+[INSERT], Operations, 93076
+[INSERT], AverageLatency(us), 1895.283273883708
+[INSERT], MinLatency(us), 247
+[INSERT], MaxLatency(us), 65119
+[INSERT], 95thPercentileLatency(us), 3041
+[INSERT], 99thPercentileLatency(us), 17839
+[INSERT], Return=OK, 93076
+[SCAN], Operations, 1007
+[SCAN], AverageLatency(us), 11196.08142999007
+[SCAN], MinLatency(us), 941
+[SCAN], MaxLatency(us), 194943
+[SCAN], 95thPercentileLatency(us), 16863
+[SCAN], 99thPercentileLatency(us), 133375
+[SCAN], Return=OK, 1007

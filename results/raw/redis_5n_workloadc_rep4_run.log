@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 861
-[OVERALL], Throughput(ops/sec), 116144.01858304297
-[TOTAL_GCS_G1_Young_Generation], Count, 7
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 29
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 3.368176538908246
+[OVERALL], RunTime(ms), 2412
+[OVERALL], Throughput(ops/sec), 41459.36981757877
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 33
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.3681592039800996
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 7
-[TOTAL_GC_TIME], Time(ms), 29
-[TOTAL_GC_TIME_%], Time(%), 3.368176538908246
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 33
+[TOTAL_GC_TIME_%], Time(%), 1.3681592039800996
 [READ], Operations, 100000
-[READ], AverageLatency(us), 126.1951
-[READ], MinLatency(us), 14
-[READ], MaxLatency(us), 15119
-[READ], 95thPercentileLatency(us), 213
-[READ], 99thPercentileLatency(us), 554
+[READ], AverageLatency(us), 374.23893
+[READ], MinLatency(us), 76
+[READ], MaxLatency(us), 18543
+[READ], 95thPercentileLatency(us), 544
+[READ], 99thPercentileLatency(us), 711
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 39.75
-[CLEANUP], MinLatency(us), 13
-[CLEANUP], MaxLatency(us), 383
-[CLEANUP], 95thPercentileLatency(us), 32
-[CLEANUP], 99thPercentileLatency(us), 383
+[CLEANUP], AverageLatency(us), 88.4375
+[CLEANUP], MinLatency(us), 26
+[CLEANUP], MaxLatency(us), 660
+[CLEANUP], 95thPercentileLatency(us), 239
+[CLEANUP], 99thPercentileLatency(us), 660

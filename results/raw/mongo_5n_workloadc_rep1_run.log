@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 4808
-[OVERALL], Throughput(ops/sec), 20798.66888519135
-[TOTAL_GCS_G1_Young_Generation], Count, 33
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 78
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.622296173044925
+[OVERALL], RunTime(ms), 21508
+[OVERALL], Throughput(ops/sec), 4649.432769202157
+[TOTAL_GCS_G1_Young_Generation], Count, 21
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 108
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.502138739073833
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 33
-[TOTAL_GC_TIME], Time(ms), 78
-[TOTAL_GC_TIME_%], Time(%), 1.622296173044925
+[TOTAL_GCs], Count, 21
+[TOTAL_GC_TIME], Time(ms), 108
+[TOTAL_GC_TIME_%], Time(%), 0.502138739073833
 [READ], Operations, 100000
-[READ], AverageLatency(us), 699.94691
-[READ], MinLatency(us), 69
-[READ], MaxLatency(us), 64095
-[READ], 95thPercentileLatency(us), 1789
-[READ], 99thPercentileLatency(us), 3451
+[READ], AverageLatency(us), 3321.62468
+[READ], MinLatency(us), 156
+[READ], MaxLatency(us), 293119
+[READ], 95thPercentileLatency(us), 3157
+[READ], 99thPercentileLatency(us), 81791
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 445.375
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 7111
-[CLEANUP], 95thPercentileLatency(us), 11
-[CLEANUP], 99thPercentileLatency(us), 7111
+[CLEANUP], AverageLatency(us), 843.625
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 13399
+[CLEANUP], 95thPercentileLatency(us), 29
+[CLEANUP], 99thPercentileLatency(us), 13399

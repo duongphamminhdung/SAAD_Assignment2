@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 44072
-[OVERALL], Throughput(ops/sec), 2269.01434017063
-[TOTAL_GCS_G1_Young_Generation], Count, 37
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 91
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.2064803049555273
+[OVERALL], RunTime(ms), 57815
+[OVERALL], Throughput(ops/sec), 1729.6549338406987
+[TOTAL_GCS_G1_Young_Generation], Count, 14
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 80
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.1383723947072559
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 37
-[TOTAL_GC_TIME], Time(ms), 91
-[TOTAL_GC_TIME_%], Time(%), 0.2064803049555273
+[TOTAL_GCs], Count, 14
+[TOTAL_GC_TIME], Time(ms), 80
+[TOTAL_GC_TIME_%], Time(%), 0.1383723947072559
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 552.6875
+[CLEANUP], AverageLatency(us), 1080.6875
 [CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 8815
-[CLEANUP], 95thPercentileLatency(us), 14
-[CLEANUP], 99thPercentileLatency(us), 8815
+[CLEANUP], MaxLatency(us), 17231
+[CLEANUP], 95thPercentileLatency(us), 28
+[CLEANUP], 99thPercentileLatency(us), 17231
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 6983.3779
-[INSERT], MinLatency(us), 747
-[INSERT], MaxLatency(us), 550911
-[INSERT], 95thPercentileLatency(us), 13567
-[INSERT], 99thPercentileLatency(us), 22175
+[INSERT], AverageLatency(us), 9152.62019
+[INSERT], MinLatency(us), 2880
+[INSERT], MaxLatency(us), 190719
+[INSERT], 95thPercentileLatency(us), 16847
+[INSERT], 99thPercentileLatency(us), 26431
 [INSERT], Return=OK, 100000

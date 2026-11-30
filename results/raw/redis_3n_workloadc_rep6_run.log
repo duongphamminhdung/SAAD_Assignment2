@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 860
-[OVERALL], Throughput(ops/sec), 116279.06976744186
-[TOTAL_GCS_G1_Young_Generation], Count, 8
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 26
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 3.0232558139534884
+[OVERALL], RunTime(ms), 2242
+[OVERALL], Throughput(ops/sec), 44603.033006244426
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 37
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.650312221231044
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 8
-[TOTAL_GC_TIME], Time(ms), 26
-[TOTAL_GC_TIME_%], Time(%), 3.0232558139534884
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 37
+[TOTAL_GC_TIME_%], Time(%), 1.650312221231044
 [READ], Operations, 100000
-[READ], AverageLatency(us), 128.12595
-[READ], MinLatency(us), 11
-[READ], MaxLatency(us), 10719
-[READ], 95thPercentileLatency(us), 212
-[READ], 99thPercentileLatency(us), 478
+[READ], AverageLatency(us), 348.87071
+[READ], MinLatency(us), 48
+[READ], MaxLatency(us), 17791
+[READ], 95thPercentileLatency(us), 496
+[READ], 99thPercentileLatency(us), 634
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 47.875
-[CLEANUP], MinLatency(us), 11
-[CLEANUP], MaxLatency(us), 503
-[CLEANUP], 95thPercentileLatency(us), 24
-[CLEANUP], 99thPercentileLatency(us), 503
+[CLEANUP], AverageLatency(us), 75.125
+[CLEANUP], MinLatency(us), 26
+[CLEANUP], MaxLatency(us), 701
+[CLEANUP], 95thPercentileLatency(us), 45
+[CLEANUP], 99thPercentileLatency(us), 701

@@ -1,10 +1,8 @@
-# MongoDB — replica set (A–E)
+# MongoDB — replica set (A–E + custom)
 
-Status: 3-node complete (A–E × 10 reps). 5-node at 38/50 — workloadd 8/10, workloade 0/10 —
-interrupted when the test Mac ran out of disk (host-level, not a DB failure; all recorded reps
-passed the failed-operation check). To resume on any machine: re-run `./run_mongo.sh` with
-`NODE_CONFIGS=5` — completed reps are skipped automatically via their run logs in
-`../results/raw/`. Custom-workload pass still pending (run it once the team defines the scenario).
+Status: **complete** — 3-node and 5-node, workloads A–E + `workload_custom`, 10 reps each
+(120/120), all recorded on the Linux test machine on 2026-11-27/28. An earlier partial run on a
+Mac (2026-11-18, 38/50 on 5 nodes) was fully re-run and is superseded.
 
 Files: `run_mongo.sh`, `docker-compose-mongo-3.yml`, `docker-compose-mongo-5.yml` — written to
 match the documented protocol above (same loop structure as `redis/run_redis.sh`, same CSV schema)

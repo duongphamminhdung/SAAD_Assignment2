@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 2283
-[OVERALL], Throughput(ops/sec), 43802.01489268507
-[TOTAL_GCS_G1_Young_Generation], Count, 14
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 47
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 2.058694699956198
+[OVERALL], RunTime(ms), 6320
+[OVERALL], Throughput(ops/sec), 15822.784810126583
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 70
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.1075949367088607
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 14
-[TOTAL_GC_TIME], Time(ms), 47
-[TOTAL_GC_TIME_%], Time(%), 2.058694699956198
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 70
+[TOTAL_GC_TIME_%], Time(%), 1.1075949367088607
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 97.8125
-[CLEANUP], MinLatency(us), 17
-[CLEANUP], MaxLatency(us), 1053
-[CLEANUP], 95thPercentileLatency(us), 67
-[CLEANUP], 99thPercentileLatency(us), 1053
+[CLEANUP], AverageLatency(us), 72.0
+[CLEANUP], MinLatency(us), 26
+[CLEANUP], MaxLatency(us), 584
+[CLEANUP], 95thPercentileLatency(us), 63
+[CLEANUP], 99thPercentileLatency(us), 584
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 346.92853
-[INSERT], MinLatency(us), 41
-[INSERT], MaxLatency(us), 13407
-[INSERT], 95thPercentileLatency(us), 510
-[INSERT], 99thPercentileLatency(us), 1207
+[INSERT], AverageLatency(us), 999.94055
+[INSERT], MinLatency(us), 329
+[INSERT], MaxLatency(us), 13431
+[INSERT], 95thPercentileLatency(us), 1467
+[INSERT], 99thPercentileLatency(us), 1973
 [INSERT], Return=OK, 100000

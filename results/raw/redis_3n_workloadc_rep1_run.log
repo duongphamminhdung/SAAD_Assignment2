@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 1071
-[OVERALL], Throughput(ops/sec), 93370.68160597573
-[TOTAL_GCS_G1_Young_Generation], Count, 8
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 28
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 2.6143790849673203
+[OVERALL], RunTime(ms), 2312
+[OVERALL], Throughput(ops/sec), 43252.59515570934
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 17
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.7352941176470588
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 8
-[TOTAL_GC_TIME], Time(ms), 28
-[TOTAL_GC_TIME_%], Time(%), 2.6143790849673203
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 17
+[TOTAL_GC_TIME_%], Time(%), 0.7352941176470588
 [READ], Operations, 100000
-[READ], AverageLatency(us), 157.57348
-[READ], MinLatency(us), 11
-[READ], MaxLatency(us), 35775
-[READ], 95thPercentileLatency(us), 335
-[READ], 99thPercentileLatency(us), 1303
+[READ], AverageLatency(us), 359.52149
+[READ], MinLatency(us), 55
+[READ], MaxLatency(us), 15319
+[READ], 95thPercentileLatency(us), 495
+[READ], 99thPercentileLatency(us), 673
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 45.625
-[CLEANUP], MinLatency(us), 12
-[CLEANUP], MaxLatency(us), 397
-[CLEANUP], 95thPercentileLatency(us), 49
-[CLEANUP], 99thPercentileLatency(us), 397
+[CLEANUP], AverageLatency(us), 99.75
+[CLEANUP], MinLatency(us), 24
+[CLEANUP], MaxLatency(us), 663
+[CLEANUP], 95thPercentileLatency(us), 310
+[CLEANUP], 99thPercentileLatency(us), 663

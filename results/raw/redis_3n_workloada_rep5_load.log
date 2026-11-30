@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 2010
-[OVERALL], Throughput(ops/sec), 49751.24378109453
-[TOTAL_GCS_G1_Young_Generation], Count, 13
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 42
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 2.0895522388059704
+[OVERALL], RunTime(ms), 6640
+[OVERALL], Throughput(ops/sec), 15060.240963855422
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 34
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.5120481927710844
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 13
-[TOTAL_GC_TIME], Time(ms), 42
-[TOTAL_GC_TIME_%], Time(%), 2.0895522388059704
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 34
+[TOTAL_GC_TIME_%], Time(%), 0.5120481927710844
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 54.4375
-[CLEANUP], MinLatency(us), 10
-[CLEANUP], MaxLatency(us), 470
+[CLEANUP], AverageLatency(us), 74.625
+[CLEANUP], MinLatency(us), 24
+[CLEANUP], MaxLatency(us), 684
 [CLEANUP], 95thPercentileLatency(us), 53
-[CLEANUP], 99thPercentileLatency(us), 470
+[CLEANUP], 99thPercentileLatency(us), 684
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 306.77565
-[INSERT], MinLatency(us), 42
-[INSERT], MaxLatency(us), 15095
-[INSERT], 95thPercentileLatency(us), 470
-[INSERT], 99thPercentileLatency(us), 1151
+[INSERT], AverageLatency(us), 1051.47809
+[INSERT], MinLatency(us), 386
+[INSERT], MaxLatency(us), 14591
+[INSERT], 95thPercentileLatency(us), 1671
+[INSERT], 99thPercentileLatency(us), 2225
 [INSERT], Return=OK, 100000

@@ -148,6 +148,36 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 # redis 3 nodes workloade rep10
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P workloads/workloade -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P workloads/workloade -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep1
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep2
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep3
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep4
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep5
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep6
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep7
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep8
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 3 nodes workload_custom rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 # redis 5 nodes workloada rep1
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P workloads/workloada -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P workloads/workloada -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
@@ -298,6 +328,36 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 # redis 5 nodes workloade rep10
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P workloads/workloade -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P workloads/workloade -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep1
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep2
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep3
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep4
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep5
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep6
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep7
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep8
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+# redis 5 nodes workload_custom rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 # mongo 3 nodes workloada rep1
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
@@ -448,6 +508,36 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 # mongo 3 nodes workloade rep10
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep1
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep2
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep3
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep4
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep5
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep6
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep7
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep8
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 3 nodes workload_custom rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 # mongo 5 nodes workloada rep1
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
@@ -562,3 +652,549 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 # mongo 5 nodes workloadd rep8
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloadd rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloadd rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloadd -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep1
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep2
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep3
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep4
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep5
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep6
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep7
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep8
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workloade rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep1
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep2
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep3
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep4
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep5
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep6
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep7
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep8
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep9
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# mongo 5 nodes workload_custom rep10
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloada rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadb rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadc rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloadd rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workloade rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 3 nodes workload_custom rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloada rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadb rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadb -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadc rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadc -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloadd rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloadd -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep7 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workloade rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P workloads/workloade -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep1 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep1 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep2 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep2 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep3 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep3 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep4 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep4 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep5 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep5 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep6 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep6 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep7 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep8 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep8 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep9 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep9 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep10 load
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16
+# cassandra 5 nodes workload_custom rep10 run
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run cassandra-cql -P /tp2-workloads/workload_custom -p hosts=cass1,cass2,cass3,cass4,cass5 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16

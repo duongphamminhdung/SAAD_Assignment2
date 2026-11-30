@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 1084
-[OVERALL], Throughput(ops/sec), 92250.92250922509
-[TOTAL_GCS_G1_Young_Generation], Count, 8
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 33
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 3.044280442804428
+[OVERALL], RunTime(ms), 4449
+[OVERALL], Throughput(ops/sec), 22476.961114857273
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 24
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.5394470667565745
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 8
-[TOTAL_GC_TIME], Time(ms), 33
-[TOTAL_GC_TIME_%], Time(%), 3.044280442804428
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 24
+[TOTAL_GC_TIME_%], Time(%), 0.5394470667565745
 [READ], Operations, 100000
-[READ], AverageLatency(us), 157.17843
-[READ], MinLatency(us), 14
-[READ], MaxLatency(us), 9631
-[READ], 95thPercentileLatency(us), 350
-[READ], 99thPercentileLatency(us), 914
+[READ], AverageLatency(us), 699.261
+[READ], MinLatency(us), 49
+[READ], MaxLatency(us), 24527
+[READ], 95thPercentileLatency(us), 3519
+[READ], 99thPercentileLatency(us), 6723
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 107.1875
-[CLEANUP], MinLatency(us), 18
-[CLEANUP], MaxLatency(us), 1175
-[CLEANUP], 95thPercentileLatency(us), 111
-[CLEANUP], 99thPercentileLatency(us), 1175
+[CLEANUP], AverageLatency(us), 81.0625
+[CLEANUP], MinLatency(us), 25
+[CLEANUP], MaxLatency(us), 811
+[CLEANUP], 95thPercentileLatency(us), 54
+[CLEANUP], 99thPercentileLatency(us), 811

@@ -18,10 +18,12 @@ Team name: **TBD**.
 ## Repository layout
 
 ```
-mongo/       replica set + run script            (3n A–E done; 5n 38/50 — resume with NODE_CONFIGS=5)
-redis/       1 master + N replicas               (3n + 5n A–E done)
-cassandra/   masterless ring                     (scripts done, smoke-tested)
+mongo/       replica set + run script            (3n + 5n, A–E + custom — recorded)
+redis/       1 master + N replicas               (3n + 5n, A–E + custom — recorded)
+cassandra/   masterless ring                     (3n + 5n, A–E + custom — recorded)
+workloads/   custom workload (IoT telemetry) + the 3 candidates
 results/     CSVs, raw YCSB logs, commands.txt   (appendix evidence)
+results/analysis/  tables (md/tex), figures (pdf/png), checks.txt, raw values
 analysis/    analyze.py: mean + 95% CI tables, figures, raw-values appendix table
 ```
 
@@ -35,22 +37,26 @@ Any parameter change must be applied to **all** databases and both configuration
 - **Resource limits (team decision): every DB container capped at 2 CPUs / 2 GB RAM**
   (`deploy.resources.limits` in every compose file) — must be identical across all 3 databases.
 - Parameters: `recordcount=100000`, `operationcount=100000`, `threads=16`.
-- Workloads: core A–E **plus one custom workload** (scenario TBD by the team).
+- Workloads: core A–E **plus one custom workload** — team chose **IoT sensor telemetry** (`workloads/workload_custom`: 93% insert / 6% read / 1% scan, `latest` distribution).
 - 10 repetitions per (database × node-config × workload); each rep = **wipe → load → run**.
 - CSV schema: `db,nodes,workload,rep,section,metric,value`.
 
 ## Test machine (source of all results)
 
-Intel Core Ultra 7 155H (16C/22T), 32 GB RAM (WSL2 allocated 15 GB), Windows 11 Home + WSL2 Ubuntu,
-Docker Desktop 4.36.0 / Docker Engine 27.3.1 (WSL2 backend), data on drive D:.
+All 360 recorded reps were run on ONE Linux machine (user `tranvo1233`, native Docker, no VM layer)
+on 2026-11-27/28, sequentially: Redis → Mongo → Cassandra, one cluster at a time.
+⚠️ TODO (owner of that machine): fill in the exact specs below — CPU / RAM / Docker version / OS.
+The earlier results from the Mac (2026-11-18, colima) were **fully re-run** and are superseded.
 
 ## Status board
 
 - [ ] Choose team name
-- [ ] Define custom workload scenario (needed for ALL databases) — **proposal with 3 candidates: `workloads/README.md`, team to pick one**
-- [x] Redis: scripts + recorded runs A–E on 3 & 5 nodes (owner: Dung) — custom workload pending
-- [x] Cassandra: scripts written + smoke-tested locally (3 & 5 nodes, 2 CPU / 2 GB per node) — recorded runs on the test machine pending
-- [ ] Mongo: scripts in `mongo/` (2 CPU / 2 GB limits); recorded 3n A–E done, 5n at 38/50 (workloadd 8/10, workloade 0/10) — finish 5n + custom workload
-- [x] Stats (mean, 95% CI) + tables + plots: `analysis/analyze.py` (tested on synthetic + smoke data; run once all CSVs are in)
+- [x] Define custom workload scenario — **IoT telemetry** chosen from the 3 candidates (`workloads/README.md`)
+- [x] Redis: recorded runs A–E + custom on 3 & 5 nodes (10 reps each)
+- [x] Mongo: recorded runs A–E + custom on 3 & 5 nodes (10 reps each)
+- [x] Cassandra: recorded runs A–E + custom on 3 & 5 nodes (10 reps each) — 2 reps of 5n custom have
+      1 failed INSERT each out of ~93k ops (QUORUM write timeout), tolerated via `MAX_FAILED_OPS`
+      and reported in `results/analysis/checks.txt`; see `fix.sh`
+- [x] Stats (mean, 95% CI) + tables + plots: `results/analysis/` (regenerated and verified 2026-11-30)
 - [ ] IEEE paper (LaTeX template on Moodle)
 - [ ] Slides (results must be complete before Nov 30)

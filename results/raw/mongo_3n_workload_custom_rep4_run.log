@@ -1,0 +1,61 @@
+/opt/java/openjdk/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/mongodb-binding/lib/logback-classic-1.1.2.jar:/ycsb/mongodb-binding/lib/logback-core-1.1.2.jar:/ycsb/mongodb-binding/lib/mongo-java-driver-3.8.0.jar:/ycsb/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar:/ycsb/mongodb-binding/lib/mongodb-binding-0.17.0.jar:/ycsb/mongodb-binding/lib/slf4j-api-1.7.25.jar:/ycsb/mongodb-binding/lib/snappy-java-1.1.7.1.jar site.ycsb.Client -t -db site.ycsb.db.MongoDbClient -P /tp2-workloads/workload_custom -p mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority -p recordcount=100000 -p operationcount=100000 -threads 16
+Command line: -t -db site.ycsb.db.MongoDbClient -P /tp2-workloads/workload_custom -p mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority -p recordcount=100000 -p operationcount=100000 -threads 16
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+[OVERALL], RunTime(ms), 127225
+[OVERALL], Throughput(ops/sec), 786.0090391039497
+[TOTAL_GCS_G1_Young_Generation], Count, 15
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 237
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.18628414226763607
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 15
+[TOTAL_GC_TIME], Time(ms), 237
+[TOTAL_GC_TIME_%], Time(%), 0.18628414226763607
+[READ], Operations, 6037
+[READ], AverageLatency(us), 2403.7243664071557
+[READ], MinLatency(us), 306
+[READ], MaxLatency(us), 672767
+[READ], 95thPercentileLatency(us), 6823
+[READ], 99thPercentileLatency(us), 62111
+[READ], Return=OK, 6037
+[CLEANUP], Operations, 16
+[CLEANUP], AverageLatency(us), 1224.875
+[CLEANUP], MinLatency(us), 3
+[CLEANUP], MaxLatency(us), 19519
+[CLEANUP], 95thPercentileLatency(us), 17
+[CLEANUP], 99thPercentileLatency(us), 19519
+[INSERT], Operations, 92981
+[INSERT], AverageLatency(us), 21574.9116378615
+[INSERT], MinLatency(us), 2692
+[INSERT], MaxLatency(us), 1043967
+[INSERT], 95thPercentileLatency(us), 107135
+[INSERT], 99thPercentileLatency(us), 292863
+[INSERT], Return=OK, 92981
+[SCAN], Operations, 982
+[SCAN], AverageLatency(us), 3432.828920570265
+[SCAN], MinLatency(us), 461
+[SCAN], MaxLatency(us), 193407
+[SCAN], 95thPercentileLatency(us), 8543
+[SCAN], 99thPercentileLatency(us), 79999
+[SCAN], Return=OK, 982

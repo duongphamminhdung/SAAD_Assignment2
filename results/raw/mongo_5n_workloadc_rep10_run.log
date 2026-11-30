@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 5824
-[OVERALL], Throughput(ops/sec), 17170.32967032967
-[TOTAL_GCS_G1_Young_Generation], Count, 34
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 85
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.459478021978022
+[OVERALL], RunTime(ms), 12535
+[OVERALL], Throughput(ops/sec), 7977.662544874352
+[TOTAL_GCS_G1_Young_Generation], Count, 18
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 153
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.2205823693657758
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 34
-[TOTAL_GC_TIME], Time(ms), 85
-[TOTAL_GC_TIME_%], Time(%), 1.459478021978022
+[TOTAL_GCs], Count, 18
+[TOTAL_GC_TIME], Time(ms), 153
+[TOTAL_GC_TIME_%], Time(%), 1.2205823693657758
 [READ], Operations, 100000
-[READ], AverageLatency(us), 865.43893
-[READ], MinLatency(us), 68
-[READ], MaxLatency(us), 63295
-[READ], 95thPercentileLatency(us), 2355
-[READ], 99thPercentileLatency(us), 5195
+[READ], AverageLatency(us), 1919.44663
+[READ], MinLatency(us), 140
+[READ], MaxLatency(us), 91135
+[READ], 95thPercentileLatency(us), 1429
+[READ], 99thPercentileLatency(us), 74047
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 538.75
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 8607
-[CLEANUP], 95thPercentileLatency(us), 11
-[CLEANUP], 99thPercentileLatency(us), 8607
+[CLEANUP], AverageLatency(us), 624.75
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 9951
+[CLEANUP], 95thPercentileLatency(us), 9
+[CLEANUP], 99thPercentileLatency(us), 9951

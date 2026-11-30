@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 3479
-[OVERALL], Throughput(ops/sec), 28743.89192296637
-[TOTAL_GCS_G1_Young_Generation], Count, 34
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 66
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.8970968669157804
+[OVERALL], RunTime(ms), 14175
+[OVERALL], Throughput(ops/sec), 7054.673721340388
+[TOTAL_GCS_G1_Young_Generation], Count, 18
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 130
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.9171075837742505
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 34
-[TOTAL_GC_TIME], Time(ms), 66
-[TOTAL_GC_TIME_%], Time(%), 1.8970968669157804
+[TOTAL_GCs], Count, 18
+[TOTAL_GC_TIME], Time(ms), 130
+[TOTAL_GC_TIME_%], Time(%), 0.9171075837742505
 [READ], Operations, 100000
-[READ], AverageLatency(us), 496.49719
-[READ], MinLatency(us), 45
-[READ], MaxLatency(us), 65151
-[READ], 95thPercentileLatency(us), 1642
-[READ], 99thPercentileLatency(us), 3739
+[READ], AverageLatency(us), 2161.77146
+[READ], MinLatency(us), 135
+[READ], MaxLatency(us), 93951
+[READ], 95thPercentileLatency(us), 1844
+[READ], 99thPercentileLatency(us), 74751
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 247.5
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 3953
-[CLEANUP], 95thPercentileLatency(us), 5
-[CLEANUP], 99thPercentileLatency(us), 3953
+[CLEANUP], AverageLatency(us), 742.5
+[CLEANUP], MinLatency(us), 1
+[CLEANUP], MaxLatency(us), 11839
+[CLEANUP], 95thPercentileLatency(us), 12
+[CLEANUP], 99thPercentileLatency(us), 11839

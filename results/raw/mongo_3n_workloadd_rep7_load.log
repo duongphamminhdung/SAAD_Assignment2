@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 43064
-[OVERALL], Throughput(ops/sec), 2322.1252089912687
-[TOTAL_GCS_G1_Young_Generation], Count, 31
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 114
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.26472227382500463
+[OVERALL], RunTime(ms), 58576
+[OVERALL], Throughput(ops/sec), 1707.1838295547664
+[TOTAL_GCS_G1_Young_Generation], Count, 14
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 73
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.12462441955749795
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 31
-[TOTAL_GC_TIME], Time(ms), 114
-[TOTAL_GC_TIME_%], Time(%), 0.26472227382500463
+[TOTAL_GCs], Count, 14
+[TOTAL_GC_TIME], Time(ms), 73
+[TOTAL_GC_TIME_%], Time(%), 0.12462441955749795
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 455.625
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 7243
-[CLEANUP], 95thPercentileLatency(us), 32
-[CLEANUP], 99thPercentileLatency(us), 7243
+[CLEANUP], AverageLatency(us), 901.5625
+[CLEANUP], MinLatency(us), 3
+[CLEANUP], MaxLatency(us), 14319
+[CLEANUP], 95thPercentileLatency(us), 53
+[CLEANUP], 99thPercentileLatency(us), 14319
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 6814.26456
-[INSERT], MinLatency(us), 850
-[INSERT], MaxLatency(us), 282623
-[INSERT], 95thPercentileLatency(us), 14647
-[INSERT], 99thPercentileLatency(us), 25663
+[INSERT], AverageLatency(us), 9267.76876
+[INSERT], MinLatency(us), 2684
+[INSERT], MaxLatency(us), 196607
+[INSERT], 95thPercentileLatency(us), 16815
+[INSERT], 99thPercentileLatency(us), 26943
 [INSERT], Return=OK, 100000

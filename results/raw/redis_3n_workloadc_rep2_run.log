@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 1317
-[OVERALL], Throughput(ops/sec), 75930.14426727411
-[TOTAL_GCS_G1_Young_Generation], Count, 8
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 38
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 2.885345482156416
+[OVERALL], RunTime(ms), 2521
+[OVERALL], Throughput(ops/sec), 39666.79888932963
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 14
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.5553351844506148
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 8
-[TOTAL_GC_TIME], Time(ms), 38
-[TOTAL_GC_TIME_%], Time(%), 2.885345482156416
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 14
+[TOTAL_GC_TIME_%], Time(%), 0.5553351844506148
 [READ], Operations, 100000
-[READ], AverageLatency(us), 198.67292
-[READ], MinLatency(us), 12
-[READ], MaxLatency(us), 36255
-[READ], 95thPercentileLatency(us), 440
-[READ], 99thPercentileLatency(us), 2237
+[READ], AverageLatency(us), 392.20619
+[READ], MinLatency(us), 71
+[READ], MaxLatency(us), 13159
+[READ], 95thPercentileLatency(us), 529
+[READ], 99thPercentileLatency(us), 684
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 98.25
-[CLEANUP], MinLatency(us), 15
-[CLEANUP], MaxLatency(us), 1141
-[CLEANUP], 95thPercentileLatency(us), 67
-[CLEANUP], 99thPercentileLatency(us), 1141
+[CLEANUP], AverageLatency(us), 109.0
+[CLEANUP], MinLatency(us), 28
+[CLEANUP], MaxLatency(us), 734
+[CLEANUP], 95thPercentileLatency(us), 417
+[CLEANUP], 99thPercentileLatency(us), 734

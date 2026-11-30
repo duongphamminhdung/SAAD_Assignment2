@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 2540
-[OVERALL], Throughput(ops/sec), 39370.07874015748
-[TOTAL_GCS_G1_Young_Generation], Count, 14
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 47
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.8503937007874016
+[OVERALL], RunTime(ms), 5643
+[OVERALL], Throughput(ops/sec), 17721.0703526493
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 20
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.354421407052986
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 14
-[TOTAL_GC_TIME], Time(ms), 47
-[TOTAL_GC_TIME_%], Time(%), 1.8503937007874016
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 20
+[TOTAL_GC_TIME_%], Time(%), 0.354421407052986
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 81.5625
-[CLEANUP], MinLatency(us), 12
-[CLEANUP], MaxLatency(us), 807
-[CLEANUP], 95thPercentileLatency(us), 118
-[CLEANUP], 99thPercentileLatency(us), 807
+[CLEANUP], AverageLatency(us), 71.375
+[CLEANUP], MinLatency(us), 27
+[CLEANUP], MaxLatency(us), 635
+[CLEANUP], 95thPercentileLatency(us), 55
+[CLEANUP], 99thPercentileLatency(us), 635
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 390.03781
-[INSERT], MinLatency(us), 43
-[INSERT], MaxLatency(us), 14375
-[INSERT], 95thPercentileLatency(us), 743
-[INSERT], 99thPercentileLatency(us), 1665
+[INSERT], AverageLatency(us), 892.00184
+[INSERT], MinLatency(us), 233
+[INSERT], MaxLatency(us), 11023
+[INSERT], 95thPercentileLatency(us), 1174
+[INSERT], 99thPercentileLatency(us), 1502
 [INSERT], Return=OK, 100000

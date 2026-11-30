@@ -4,6 +4,9 @@ YCSB Client 0.17.0
 
 Loading workload...
 Starting test.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
@@ -18,30 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 41006
-[OVERALL], Throughput(ops/sec), 2438.667512071404
-[TOTAL_GCS_G1_Young_Generation], Count, 37
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 77
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.18777739842949812
+[OVERALL], RunTime(ms), 83060
+[OVERALL], Throughput(ops/sec), 1203.9489525644112
+[TOTAL_GCS_G1_Young_Generation], Count, 14
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 82
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.09872381411028172
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 37
-[TOTAL_GC_TIME], Time(ms), 77
-[TOTAL_GC_TIME_%], Time(%), 0.18777739842949812
+[TOTAL_GCs], Count, 14
+[TOTAL_GC_TIME], Time(ms), 82
+[TOTAL_GC_TIME_%], Time(%), 0.09872381411028172
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 485.5625
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 7535
-[CLEANUP], 95thPercentileLatency(us), 222
-[CLEANUP], 99thPercentileLatency(us), 7535
+[CLEANUP], AverageLatency(us), 755.4375
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 11839
+[CLEANUP], 95thPercentileLatency(us), 109
+[CLEANUP], 99thPercentileLatency(us), 11839
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 6501.41681
-[INSERT], MinLatency(us), 638
-[INSERT], MaxLatency(us), 602623
-[INSERT], 95thPercentileLatency(us), 12823
-[INSERT], 99thPercentileLatency(us), 20511
+[INSERT], AverageLatency(us), 13085.62255
+[INSERT], MinLatency(us), 3618
+[INSERT], MaxLatency(us), 1244159
+[INSERT], 95thPercentileLatency(us), 22543
+[INSERT], 99thPercentileLatency(us), 58591
 [INSERT], Return=OK, 100000

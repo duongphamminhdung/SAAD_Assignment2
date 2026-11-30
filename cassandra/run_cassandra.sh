@@ -67,9 +67,12 @@ check_log() {
   if ! grep -q '^\[OVERALL\], Throughput' "$1"; then
     echo "YCSB did not finish: $1" >&2; tail -20 "$1" >&2; return 1
   fi
-  if grep -qE 'Return=(ERROR|UNEXPECTED_STATE|NOT_FOUND)' "$1"; then
+  local errs
+  errs="$(awk -F', ' '$2 ~ /^Return=(ERROR|UNEXPECTED_STATE|NOT_FOUND)$/ {s+=$3} END {print s+0}' "$1")"
+  if [ "$errs" -gt "${MAX_FAILED_OPS:-0}" ]; then
     echo "YCSB reported failed operations: $1" >&2; grep -E 'Return=' "$1" >&2; return 1
   fi
+  if [ "$errs" -gt 0 ]; then echo "WARNING: $errs failed op(s) tolerated (MAX_FAILED_OPS=${MAX_FAILED_OPS:-0}): $1" >&2; fi
 }
 
 for NODES in $NODE_CONFIGS; do

@@ -1,0 +1,1109 @@
+== 3-node cluster: bring up
+ Container redis2  Creating
+ Container redis3  Creating
+ Container redis1  Creating
+ Container redis1  Created
+ Container redis2  Created
+ Container redis3  Created
+ Container redis2  Starting
+ Container redis3  Starting
+ Container redis1  Starting
+ Container redis2  Started
+ Container redis1  Started
+ Container redis3  Started
+== waiting for role:master + connected_slaves:2 
+-- workloada rep1: load
+-- workloada rep1: run
+-- workloada rep2: load
+-- workloada rep2: run
+-- workloada rep3: load
+-- workloada rep3: run
+-- workloada rep4: load
+-- workloada rep4: run
+-- workloada rep5: load
+-- workloada rep5: run
+-- workloada rep6: load
+-- workloada rep6: run
+-- workloada rep7: load
+-- workloada rep7: run
+-- workloada rep8: load
+-- workloada rep8: run
+-- workloada rep9: load
+-- workloada rep9: run
+-- workloada rep10: load
+-- workloada rep10: run
+-- workloadb rep1: load
+-- workloadb rep1: run
+-- workloadb rep2: load
+-- workloadb rep2: run
+-- workloadb rep3: load
+-- workloadb rep3: run
+-- workloadb rep4: load
+-- workloadb rep4: run
+-- workloadb rep5: load
+-- workloadb rep5: run
+-- workloadb rep6: load
+-- workloadb rep6: run
+-- workloadb rep7: load
+-- workloadb rep7: run
+-- workloadb rep8: load
+-- workloadb rep8: run
+-- workloadb rep9: load
+-- workloadb rep9: run
+-- workloadb rep10: load
+-- workloadb rep10: run
+-- workloadc rep1: load
+-- workloadc rep1: run
+-- workloadc rep2: load
+-- workloadc rep2: run
+-- workloadc rep3: load
+-- workloadc rep3: run
+-- workloadc rep4: load
+-- workloadc rep4: run
+-- workloadc rep5: load
+-- workloadc rep5: run
+-- workloadc rep6: load
+-- workloadc rep6: run
+-- workloadc rep7: load
+-- workloadc rep7: run
+-- workloadc rep8: load
+-- workloadc rep8: run
+-- workloadc rep9: load
+-- workloadc rep9: run
+-- workloadc rep10: load
+-- workloadc rep10: run
+-- workloadd rep1: load
+-- workloadd rep1: run
+-- workloadd rep2: load
+-- workloadd rep2: run
+-- workloadd rep3: load
+-- workloadd rep3: run
+-- workloadd rep4: load
+-- workloadd rep4: run
+-- workloadd rep5: load
+-- workloadd rep5: run
+-- workloadd rep6: load
+-- workloadd rep6: run
+-- workloadd rep7: load
+-- workloadd rep7: run
+-- workloadd rep8: load
+-- workloadd rep8: run
+-- workloadd rep9: load
+-- workloadd rep9: run
+-- workloadd rep10: load
+-- workloadd rep10: run
+-- workloade rep1: load
+-- workloade rep1: run
+-- workloade rep2: load
+-- workloade rep2: run
+-- workloade rep3: load
+-- workloade rep3: run
+-- workloade rep4: load
+-- workloade rep4: run
+-- workloade rep5: load
+-- workloade rep5: run
+-- workloade rep6: load
+-- workloade rep6: run
+-- workloade rep7: load
+-- workloade rep7: run
+-- workloade rep8: load
+-- workloade rep8: run
+-- workloade rep9: load
+-- workloade rep9: run
+-- workloade rep10: load
+-- workloade rep10: run
+-- workload_custom rep1: load
+-- workload_custom rep1: run
+-- workload_custom rep2: load
+-- workload_custom rep2: run
+-- workload_custom rep3: load
+-- workload_custom rep3: run
+-- workload_custom rep4: load
+-- workload_custom rep4: run
+-- workload_custom rep5: load
+-- workload_custom rep5: run
+-- workload_custom rep6: load
+-- workload_custom rep6: run
+-- workload_custom rep7: load
+-- workload_custom rep7: run
+-- workload_custom rep8: load
+-- workload_custom rep8: run
+-- workload_custom rep9: load
+-- workload_custom rep9: run
+-- workload_custom rep10: load
+-- workload_custom rep10: run
+ Container redis3  Stopping
+ Container redis1  Stopping
+ Container redis2  Stopping
+ Container redis3  Stopped
+ Container redis3  Removing
+ Container redis3  Removed
+ Container redis2  Stopped
+ Container redis2  Removing
+ Container redis2  Removed
+ Container redis1  Stopped
+ Container redis1  Removing
+ Container redis1  Removed
+== 5-node cluster: bring up
+ Container redis4  Creating
+ Container redis1  Creating
+ Container redis2  Creating
+ Container redis5  Creating
+ Container redis3  Creating
+ Container redis4  Created
+ Container redis1  Created
+ Container redis2  Created
+ Container redis3  Created
+ Container redis5  Created
+ Container redis5  Starting
+ Container redis1  Starting
+ Container redis3  Starting
+ Container redis4  Starting
+ Container redis2  Starting
+ Container redis2  Started
+ Container redis1  Started
+ Container redis3  Started
+ Container redis4  Started
+ Container redis5  Started
+== waiting for role:master + connected_slaves:4 .
+-- workloada rep1: load
+-- workloada rep1: run
+-- workloada rep2: load
+-- workloada rep2: run
+-- workloada rep3: load
+-- workloada rep3: run
+-- workloada rep4: load
+-- workloada rep4: run
+-- workloada rep5: load
+-- workloada rep5: run
+-- workloada rep6: load
+-- workloada rep6: run
+-- workloada rep7: load
+-- workloada rep7: run
+-- workloada rep8: load
+-- workloada rep8: run
+-- workloada rep9: load
+-- workloada rep9: run
+-- workloada rep10: load
+-- workloada rep10: run
+-- workloadb rep1: load
+-- workloadb rep1: run
+-- workloadb rep2: load
+-- workloadb rep2: run
+-- workloadb rep3: load
+-- workloadb rep3: run
+-- workloadb rep4: load
+-- workloadb rep4: run
+-- workloadb rep5: load
+-- workloadb rep5: run
+-- workloadb rep6: load
+-- workloadb rep6: run
+-- workloadb rep7: load
+-- workloadb rep7: run
+-- workloadb rep8: load
+-- workloadb rep8: run
+-- workloadb rep9: load
+-- workloadb rep9: run
+-- workloadb rep10: load
+-- workloadb rep10: run
+-- workloadc rep1: load
+-- workloadc rep1: run
+-- workloadc rep2: load
+-- workloadc rep2: run
+-- workloadc rep3: load
+-- workloadc rep3: run
+-- workloadc rep4: load
+-- workloadc rep4: run
+-- workloadc rep5: load
+-- workloadc rep5: run
+-- workloadc rep6: load
+-- workloadc rep6: run
+-- workloadc rep7: load
+-- workloadc rep7: run
+-- workloadc rep8: load
+-- workloadc rep8: run
+-- workloadc rep9: load
+-- workloadc rep9: run
+-- workloadc rep10: load
+-- workloadc rep10: run
+-- workloadd rep1: load
+-- workloadd rep1: run
+-- workloadd rep2: load
+-- workloadd rep2: run
+-- workloadd rep3: load
+-- workloadd rep3: run
+-- workloadd rep4: load
+-- workloadd rep4: run
+-- workloadd rep5: load
+-- workloadd rep5: run
+-- workloadd rep6: load
+-- workloadd rep6: run
+-- workloadd rep7: load
+-- workloadd rep7: run
+-- workloadd rep8: load
+-- workloadd rep8: run
+-- workloadd rep9: load
+-- workloadd rep9: run
+-- workloadd rep10: load
+-- workloadd rep10: run
+-- workloade rep1: load
+-- workloade rep1: run
+-- workloade rep2: load
+-- workloade rep2: run
+-- workloade rep3: load
+-- workloade rep3: run
+-- workloade rep4: load
+-- workloade rep4: run
+-- workloade rep5: load
+-- workloade rep5: run
+-- workloade rep6: load
+-- workloade rep6: run
+-- workloade rep7: load
+-- workloade rep7: run
+-- workloade rep8: load
+-- workloade rep8: run
+-- workloade rep9: load
+-- workloade rep9: run
+-- workloade rep10: load
+-- workloade rep10: run
+-- workload_custom rep1: load
+-- workload_custom rep1: run
+-- workload_custom rep2: load
+-- workload_custom rep2: run
+-- workload_custom rep3: load
+-- workload_custom rep3: run
+-- workload_custom rep4: load
+-- workload_custom rep4: run
+-- workload_custom rep5: load
+-- workload_custom rep5: run
+-- workload_custom rep6: load
+-- workload_custom rep6: run
+-- workload_custom rep7: load
+-- workload_custom rep7: run
+-- workload_custom rep8: load
+-- workload_custom rep8: run
+-- workload_custom rep9: load
+-- workload_custom rep9: run
+-- workload_custom rep10: load
+-- workload_custom rep10: run
+ Container redis2  Stopping
+ Container redis3  Stopping
+ Container redis1  Stopping
+ Container redis4  Stopping
+ Container redis5  Stopping
+ Container redis1  Stopped
+ Container redis1  Removing
+ Container redis1  Removed
+ Container redis3  Stopped
+ Container redis3  Removing
+ Container redis3  Removed
+ Container redis4  Stopped
+ Container redis4  Removing
+ Container redis4  Removed
+ Container redis5  Stopped
+ Container redis5  Removing
+ Container redis5  Removed
+ Container redis2  Stopped
+ Container redis2  Removing
+ Container redis2  Removed
+== done; CSV: /home/tranvo1233/SAAD_Assignment2/redis/../results/redis_results.csv
+== 3-node cluster: bring up
+ Container mongo3  Creating
+ Container mongo1  Creating
+ Container mongo2  Creating
+ Container mongo3  Created
+ Container mongo1  Created
+ Container mongo2  Created
+ Container mongo3  Starting
+ Container mongo1  Starting
+ Container mongo2  Starting
+ Container mongo1  Started
+ Container mongo2  Started
+ Container mongo3  Started
+== waiting for mongod 
+== rs.initiate (rs0, 3 members)
+== waiting for 1 PRIMARY + 2 SECONDARY .......
+-- workloada rep1: load
+-- workloada rep1: run
+-- workloada rep2: load
+-- workloada rep2: run
+-- workloada rep3: load
+-- workloada rep3: run
+-- workloada rep4: load
+-- workloada rep4: run
+-- workloada rep5: load
+-- workloada rep5: run
+-- workloada rep6: load
+-- workloada rep6: run
+-- workloada rep7: load
+-- workloada rep7: run
+-- workloada rep8: load
+-- workloada rep8: run
+-- workloada rep9: load
+-- workloada rep9: run
+-- workloada rep10: load
+-- workloada rep10: run
+-- workloadb rep1: load
+-- workloadb rep1: run
+-- workloadb rep2: load
+-- workloadb rep2: run
+-- workloadb rep3: load
+-- workloadb rep3: run
+-- workloadb rep4: load
+-- workloadb rep4: run
+-- workloadb rep5: load
+-- workloadb rep5: run
+-- workloadb rep6: load
+-- workloadb rep6: run
+-- workloadb rep7: load
+-- workloadb rep7: run
+-- workloadb rep8: load
+-- workloadb rep8: run
+-- workloadb rep9: load
+-- workloadb rep9: run
+-- workloadb rep10: load
+-- workloadb rep10: run
+-- workloadc rep1: load
+-- workloadc rep1: run
+-- workloadc rep2: load
+-- workloadc rep2: run
+-- workloadc rep3: load
+-- workloadc rep3: run
+-- workloadc rep4: load
+-- workloadc rep4: run
+-- workloadc rep5: load
+-- workloadc rep5: run
+-- workloadc rep6: load
+-- workloadc rep6: run
+-- workloadc rep7: load
+-- workloadc rep7: run
+-- workloadc rep8: load
+-- workloadc rep8: run
+-- workloadc rep9: load
+-- workloadc rep9: run
+-- workloadc rep10: load
+-- workloadc rep10: run
+-- workloadd rep1: load
+-- workloadd rep1: run
+-- workloadd rep2: load
+-- workloadd rep2: run
+-- workloadd rep3: load
+-- workloadd rep3: run
+-- workloadd rep4: load
+-- workloadd rep4: run
+-- workloadd rep5: load
+-- workloadd rep5: run
+-- workloadd rep6: load
+-- workloadd rep6: run
+-- workloadd rep7: load
+-- workloadd rep7: run
+-- workloadd rep8: load
+-- workloadd rep8: run
+-- workloadd rep9: load
+-- workloadd rep9: run
+-- workloadd rep10: load
+-- workloadd rep10: run
+-- workloade rep1: load
+-- workloade rep1: run
+-- workloade rep2: load
+-- workloade rep2: run
+-- workloade rep3: load
+-- workloade rep3: run
+-- workloade rep4: load
+-- workloade rep4: run
+-- workloade rep5: load
+-- workloade rep5: run
+-- workloade rep6: load
+-- workloade rep6: run
+-- workloade rep7: load
+-- workloade rep7: run
+-- workloade rep8: load
+-- workloade rep8: run
+-- workloade rep9: load
+-- workloade rep9: run
+-- workloade rep10: load
+-- workloade rep10: run
+-- workload_custom rep1: load
+-- workload_custom rep1: run
+-- workload_custom rep2: load
+-- workload_custom rep2: run
+-- workload_custom rep3: load
+-- workload_custom rep3: run
+-- workload_custom rep4: load
+-- workload_custom rep4: run
+-- workload_custom rep5: load
+-- workload_custom rep5: run
+-- workload_custom rep6: load
+-- workload_custom rep6: run
+-- workload_custom rep7: load
+-- workload_custom rep7: run
+-- workload_custom rep8: load
+-- workload_custom rep8: run
+-- workload_custom rep9: load
+-- workload_custom rep9: run
+-- workload_custom rep10: load
+-- workload_custom rep10: run
+ Container mongo3  Stopping
+ Container mongo1  Stopping
+ Container mongo2  Stopping
+ Container mongo1  Stopped
+ Container mongo1  Removing
+ Container mongo2  Stopped
+ Container mongo2  Removing
+ Container mongo1  Removed
+ Container mongo3  Stopped
+ Container mongo3  Removing
+ Container mongo2  Removed
+ Container mongo3  Removed
+== 5-node cluster: bring up
+ Container mongo4  Creating
+ Container mongo1  Creating
+ Container mongo2  Creating
+ Container mongo3  Creating
+ Container mongo5  Creating
+ Container mongo2  Created
+ Container mongo3  Created
+ Container mongo4  Created
+ Container mongo5  Created
+ Container mongo1  Created
+ Container mongo5  Starting
+ Container mongo4  Starting
+ Container mongo2  Starting
+ Container mongo1  Starting
+ Container mongo3  Starting
+ Container mongo2  Started
+ Container mongo5  Started
+ Container mongo1  Started
+ Container mongo4  Started
+ Container mongo3  Started
+== waiting for mongod 
+== rs.initiate (rs0, 5 members)
+== waiting for 1 PRIMARY + 4 SECONDARY .......
+-- workloada rep1: load
+-- workloada rep1: run
+-- workloada rep2: load
+-- workloada rep2: run
+-- workloada rep3: load
+-- workloada rep3: run
+-- workloada rep4: load
+-- workloada rep4: run
+-- workloada rep5: load
+-- workloada rep5: run
+-- workloada rep6: load
+-- workloada rep6: run
+-- workloada rep7: load
+-- workloada rep7: run
+-- workloada rep8: load
+-- workloada rep8: run
+-- workloada rep9: load
+-- workloada rep9: run
+-- workloada rep10: load
+-- workloada rep10: run
+-- workloadb rep1: load
+-- workloadb rep1: run
+-- workloadb rep2: load
+-- workloadb rep2: run
+-- workloadb rep3: load
+-- workloadb rep3: run
+-- workloadb rep4: load
+-- workloadb rep4: run
+-- workloadb rep5: load
+-- workloadb rep5: run
+-- workloadb rep6: load
+-- workloadb rep6: run
+-- workloadb rep7: load
+-- workloadb rep7: run
+-- workloadb rep8: load
+-- workloadb rep8: run
+-- workloadb rep9: load
+-- workloadb rep9: run
+-- workloadb rep10: load
+-- workloadb rep10: run
+-- workloadc rep1: load
+-- workloadc rep1: run
+-- workloadc rep2: load
+-- workloadc rep2: run
+-- workloadc rep3: load
+-- workloadc rep3: run
+-- workloadc rep4: load
+-- workloadc rep4: run
+-- workloadc rep5: load
+-- workloadc rep5: run
+-- workloadc rep6: load
+-- workloadc rep6: run
+-- workloadc rep7: load
+-- workloadc rep7: run
+-- workloadc rep8: load
+-- workloadc rep8: run
+-- workloadc rep9: load
+-- workloadc rep9: run
+-- workloadc rep10: load
+-- workloadc rep10: run
+-- workloadd rep1: load
+-- workloadd rep1: run
+-- workloadd rep2: load
+-- workloadd rep2: run
+-- workloadd rep3: load
+-- workloadd rep3: run
+-- workloadd rep4: load
+-- workloadd rep4: run
+-- workloadd rep5: load
+-- workloadd rep5: run
+-- workloadd rep6: load
+-- workloadd rep6: run
+-- workloadd rep7: load
+-- workloadd rep7: run
+-- workloadd rep8: load
+-- workloadd rep8: run
+-- workloadd rep9: load
+-- workloadd rep9: run
+-- workloadd rep10: load
+-- workloadd rep10: run
+-- workloade rep1: load
+-- workloade rep1: run
+-- workloade rep2: load
+-- workloade rep2: run
+-- workloade rep3: load
+-- workloade rep3: run
+-- workloade rep4: load
+-- workloade rep4: run
+-- workloade rep5: load
+-- workloade rep5: run
+-- workloade rep6: load
+-- workloade rep6: run
+-- workloade rep7: load
+-- workloade rep7: run
+-- workloade rep8: load
+-- workloade rep8: run
+-- workloade rep9: load
+-- workloade rep9: run
+-- workloade rep10: load
+-- workloade rep10: run
+-- workload_custom rep1: load
+-- workload_custom rep1: run
+-- workload_custom rep2: load
+-- workload_custom rep2: run
+-- workload_custom rep3: load
+-- workload_custom rep3: run
+-- workload_custom rep4: load
+-- workload_custom rep4: run
+-- workload_custom rep5: load
+-- workload_custom rep5: run
+-- workload_custom rep6: load
+-- workload_custom rep6: run
+-- workload_custom rep7: load
+-- workload_custom rep7: run
+-- workload_custom rep8: load
+-- workload_custom rep8: run
+-- workload_custom rep9: load
+-- workload_custom rep9: run
+-- workload_custom rep10: load
+-- workload_custom rep10: run
+ Container mongo3  Stopping
+ Container mongo4  Stopping
+ Container mongo5  Stopping
+ Container mongo2  Stopping
+ Container mongo1  Stopping
+ Container mongo4  Stopped
+ Container mongo4  Removing
+ Container mongo4  Removed
+ Container mongo2  Stopped
+ Container mongo2  Removing
+ Container mongo3  Stopped
+ Container mongo3  Removing
+ Container mongo2  Removed
+ Container mongo5  Stopped
+ Container mongo5  Removing
+ Container mongo1  Stopped
+ Container mongo1  Removing
+ Container mongo5  Removed
+ Container mongo3  Removed
+ Container mongo1  Removed
+== done; CSV: /home/tranvo1233/SAAD_Assignment2/mongo/../results/mongo_results.csv
+== 3-node ring: bring up (nodes join one at a time, can take several minutes)
+ Container cass1  Creating
+ Container cass1  Created
+ Container cass2  Creating
+ Container cass2  Created
+ Container cass3  Creating
+ Container cass3  Created
+ Container cass1  Starting
+ Container cass1  Started
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass2  Starting
+ Container cass2  Started
+ Container cass2  Waiting
+ Container cass2  Healthy
+ Container cass3  Starting
+ Container cass3  Started
+ Container cass1  Waiting
+ Container cass2  Waiting
+ Container cass3  Waiting
+ Container cass1  Healthy
+ Container cass2  Healthy
+ Container cass3  Healthy
+== waiting for 3 x UN 
+Datacenter: DC1
+===============
+Status=Up/Down
+|/ State=Normal/Leaving/Joining/Moving
+--  Address     Load        Tokens  Owns (effective)  Host ID                               Rack
+UN  172.18.0.3  85.08 KiB   16      59.3%             b992a27d-01e4-4a2a-a9ba-582897bebb76  RAC1
+UN  172.18.0.2  119.8 KiB   16      64.7%             6017ea59-54bd-455e-814b-ec66678d21fd  RAC1
+UN  172.18.0.4  114.61 KiB  16      76.0%             3a9491f7-7b0f-4deb-882c-ebff938af374  RAC1
+
+== keyspace ycsb RF=3, consistency QUORUM
+-- 3n workloada rep1: load
+-- 3n workloada rep1: run
+-- 3n workloada rep2: load
+-- 3n workloada rep2: run
+-- 3n workloada rep3: load
+-- 3n workloada rep3: run
+-- 3n workloada rep4: load
+-- 3n workloada rep4: run
+-- 3n workloada rep5: load
+-- 3n workloada rep5: run
+-- 3n workloada rep6: load
+-- 3n workloada rep6: run
+-- 3n workloada rep7: load
+-- 3n workloada rep7: run
+-- 3n workloada rep8: load
+-- 3n workloada rep8: run
+-- 3n workloada rep9: load
+-- 3n workloada rep9: run
+-- 3n workloada rep10: load
+-- 3n workloada rep10: run
+-- 3n workloadb rep1: load
+-- 3n workloadb rep1: run
+-- 3n workloadb rep2: load
+-- 3n workloadb rep2: run
+-- 3n workloadb rep3: load
+-- 3n workloadb rep3: run
+-- 3n workloadb rep4: load
+-- 3n workloadb rep4: run
+-- 3n workloadb rep5: load
+-- 3n workloadb rep5: run
+-- 3n workloadb rep6: load
+-- 3n workloadb rep6: run
+-- 3n workloadb rep7: load
+-- 3n workloadb rep7: run
+-- 3n workloadb rep8: load
+-- 3n workloadb rep8: run
+-- 3n workloadb rep9: load
+-- 3n workloadb rep9: run
+-- 3n workloadb rep10: load
+-- 3n workloadb rep10: run
+-- 3n workloadc rep1: load
+-- 3n workloadc rep1: run
+-- 3n workloadc rep2: load
+-- 3n workloadc rep2: run
+-- 3n workloadc rep3: load
+-- 3n workloadc rep3: run
+-- 3n workloadc rep4: load
+-- 3n workloadc rep4: run
+-- 3n workloadc rep5: load
+-- 3n workloadc rep5: run
+-- 3n workloadc rep6: load
+-- 3n workloadc rep6: run
+-- 3n workloadc rep7: load
+-- 3n workloadc rep7: run
+-- 3n workloadc rep8: load
+-- 3n workloadc rep8: run
+-- 3n workloadc rep9: load
+-- 3n workloadc rep9: run
+-- 3n workloadc rep10: load
+-- 3n workloadc rep10: run
+-- 3n workloadd rep1: load
+-- 3n workloadd rep1: run
+-- 3n workloadd rep2: load
+-- 3n workloadd rep2: run
+-- 3n workloadd rep3: load
+-- 3n workloadd rep3: run
+-- 3n workloadd rep4: load
+-- 3n workloadd rep4: run
+-- 3n workloadd rep5: load
+-- 3n workloadd rep5: run
+-- 3n workloadd rep6: load
+-- 3n workloadd rep6: run
+-- 3n workloadd rep7: load
+-- 3n workloadd rep7: run
+-- 3n workloadd rep8: load
+-- 3n workloadd rep8: run
+-- 3n workloadd rep9: load
+-- 3n workloadd rep9: run
+-- 3n workloadd rep10: load
+-- 3n workloadd rep10: run
+-- 3n workloade rep1: load
+-- 3n workloade rep1: run
+-- 3n workloade rep2: load
+-- 3n workloade rep2: run
+-- 3n workloade rep3: load
+-- 3n workloade rep3: run
+-- 3n workloade rep4: load
+-- 3n workloade rep4: run
+-- 3n workloade rep5: load
+-- 3n workloade rep5: run
+-- 3n workloade rep6: load
+-- 3n workloade rep6: run
+-- 3n workloade rep7: load
+-- 3n workloade rep7: run
+-- 3n workloade rep8: load
+-- 3n workloade rep8: run
+-- 3n workloade rep9: load
+-- 3n workloade rep9: run
+-- 3n workloade rep10: load
+-- 3n workloade rep10: run
+-- 3n workload_custom rep1: load
+-- 3n workload_custom rep1: run
+-- 3n workload_custom rep2: load
+-- 3n workload_custom rep2: run
+-- 3n workload_custom rep3: load
+-- 3n workload_custom rep3: run
+-- 3n workload_custom rep4: load
+-- 3n workload_custom rep4: run
+-- 3n workload_custom rep5: load
+-- 3n workload_custom rep5: run
+-- 3n workload_custom rep6: load
+-- 3n workload_custom rep6: run
+-- 3n workload_custom rep7: load
+-- 3n workload_custom rep7: run
+-- 3n workload_custom rep8: load
+-- 3n workload_custom rep8: run
+-- 3n workload_custom rep9: load
+-- 3n workload_custom rep9: run
+-- 3n workload_custom rep10: load
+-- 3n workload_custom rep10: run
+ Container cass3  Stopping
+ Container cass3  Stopped
+ Container cass3  Removing
+ Container cass3  Removed
+ Container cass2  Stopping
+ Container cass2  Stopped
+ Container cass2  Removing
+ Container cass2  Removed
+ Container cass1  Stopping
+ Container cass1  Stopped
+ Container cass1  Removing
+ Container cass1  Removed
+== 5-node ring: bring up (nodes join one at a time, can take several minutes)
+ Container cass1  Creating
+ Container cass1  Created
+ Container cass2  Creating
+ Container cass2  Created
+ Container cass3  Creating
+ Container cass3  Created
+ Container cass4  Creating
+ Container cass4  Created
+ Container cass5  Creating
+ Container cass5  Created
+ Container cass1  Starting
+ Container cass1  Started
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass2  Starting
+ Container cass2  Started
+ Container cass2  Waiting
+ Container cass2  Healthy
+ Container cass3  Starting
+ Container cass3  Started
+ Container cass3  Waiting
+ Container cass3  Healthy
+ Container cass4  Starting
+ Container cass4  Started
+ Container cass4  Waiting
+ Container cass4  Healthy
+ Container cass5  Starting
+ Container cass5  Started
+ Container cass2  Waiting
+ Container cass3  Waiting
+ Container cass4  Waiting
+ Container cass5  Waiting
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass3  Healthy
+ Container cass4  Healthy
+ Container cass2  Healthy
+ Container cass5  Healthy
+== waiting for 5 x UN 
+Datacenter: DC1
+===============
+Status=Up/Down
+|/ State=Normal/Leaving/Joining/Moving
+--  Address     Load        Tokens  Owns (effective)  Host ID                               Rack
+UN  172.18.0.6  114.62 KiB  16      37.0%             391f6479-0f9d-4696-a7c4-3f0be711a067  RAC1
+UN  172.18.0.3  80.03 KiB   16      38.1%             85ebb6df-aeb4-4679-8083-8a9491082db1  RAC1
+UN  172.18.0.4  80.05 KiB   16      43.2%             dafa1a6d-df5c-43b7-bc16-86a65093b34c  RAC1
+UN  172.18.0.2  119.81 KiB  16      36.8%             5969e6c4-a8b2-4ae9-b417-9a5da7fe0e55  RAC1
+UN  172.18.0.5  80.06 KiB   16      44.9%             bce5916b-0726-4c95-9939-7fb3f046a32f  RAC1
+
+== keyspace ycsb RF=5, consistency QUORUM
+-- 5n workloada rep1: load
+-- 5n workloada rep1: run
+-- 5n workloada rep2: load
+-- 5n workloada rep2: run
+-- 5n workloada rep3: load
+-- 5n workloada rep3: run
+-- 5n workloada rep4: load
+-- 5n workloada rep4: run
+-- 5n workloada rep5: load
+-- 5n workloada rep5: run
+-- 5n workloada rep6: load
+-- 5n workloada rep6: run
+-- 5n workloada rep7: load
+-- 5n workloada rep7: run
+-- 5n workloada rep8: load
+-- 5n workloada rep8: run
+-- 5n workloada rep9: load
+-- 5n workloada rep9: run
+-- 5n workloada rep10: load
+-- 5n workloada rep10: run
+-- 5n workloadb rep1: load
+-- 5n workloadb rep1: run
+-- 5n workloadb rep2: load
+-- 5n workloadb rep2: run
+-- 5n workloadb rep3: load
+-- 5n workloadb rep3: run
+-- 5n workloadb rep4: load
+-- 5n workloadb rep4: run
+-- 5n workloadb rep5: load
+-- 5n workloadb rep5: run
+-- 5n workloadb rep6: load
+-- 5n workloadb rep6: run
+-- 5n workloadb rep7: load
+-- 5n workloadb rep7: run
+-- 5n workloadb rep8: load
+-- 5n workloadb rep8: run
+-- 5n workloadb rep9: load
+-- 5n workloadb rep9: run
+-- 5n workloadb rep10: load
+-- 5n workloadb rep10: run
+-- 5n workloadc rep1: load
+-- 5n workloadc rep1: run
+-- 5n workloadc rep2: load
+-- 5n workloadc rep2: run
+-- 5n workloadc rep3: load
+-- 5n workloadc rep3: run
+-- 5n workloadc rep4: load
+-- 5n workloadc rep4: run
+-- 5n workloadc rep5: load
+-- 5n workloadc rep5: run
+-- 5n workloadc rep6: load
+-- 5n workloadc rep6: run
+-- 5n workloadc rep7: load
+-- 5n workloadc rep7: run
+-- 5n workloadc rep8: load
+-- 5n workloadc rep8: run
+-- 5n workloadc rep9: load
+-- 5n workloadc rep9: run
+-- 5n workloadc rep10: load
+-- 5n workloadc rep10: run
+-- 5n workloadd rep1: load
+-- 5n workloadd rep1: run
+-- 5n workloadd rep2: load
+-- 5n workloadd rep2: run
+-- 5n workloadd rep3: load
+-- 5n workloadd rep3: run
+-- 5n workloadd rep4: load
+-- 5n workloadd rep4: run
+-- 5n workloadd rep5: load
+-- 5n workloadd rep5: run
+-- 5n workloadd rep6: load
+-- 5n workloadd rep6: run
+-- 5n workloadd rep7: load
+-- 5n workloadd rep7: run
+-- 5n workloadd rep8: load
+-- 5n workloadd rep8: run
+-- 5n workloadd rep9: load
+-- 5n workloadd rep9: run
+-- 5n workloadd rep10: load
+-- 5n workloadd rep10: run
+-- 5n workloade rep1: load
+-- 5n workloade rep1: run
+-- 5n workloade rep2: load
+-- 5n workloade rep2: run
+-- 5n workloade rep3: load
+-- 5n workloade rep3: run
+-- 5n workloade rep4: load
+-- 5n workloade rep4: run
+-- 5n workloade rep5: load
+-- 5n workloade rep5: run
+-- 5n workloade rep6: load
+-- 5n workloade rep6: run
+-- 5n workloade rep7: load
+-- 5n workloade rep7: run
+-- 5n workloade rep8: load
+-- 5n workloade rep8: run
+-- 5n workloade rep9: load
+-- 5n workloade rep9: run
+-- 5n workloade rep10: load
+-- 5n workloade rep10: run
+-- 5n workload_custom rep1: load
+-- 5n workload_custom rep1: run
+-- 5n workload_custom rep2: load
+-- 5n workload_custom rep2: run
+-- 5n workload_custom rep3: load
+-- 5n workload_custom rep3: run
+YCSB reported failed operations: /home/tranvo1233/SAAD_Assignment2/cassandra/../results/raw/cassandra_5n_workload_custom_rep3_run.log.tmp
+[READ], Return=OK, 5937
+[INSERT], Return=OK, 93095
+[INSERT], Return=ERROR, 1
+[SCAN], Return=OK, 967
+run_cassandra.sh FAILED (nodes=5 workload=workload_custom rep=3); see results/raw/
+== 5-node ring: bring up (nodes join one at a time, can take several minutes)
+ Container cass1  Creating
+ Container cass1  Created
+ Container cass2  Creating
+ Container cass2  Created
+ Container cass3  Creating
+ Container cass3  Created
+ Container cass4  Creating
+ Container cass4  Created
+ Container cass5  Creating
+ Container cass5  Created
+ Container cass1  Starting
+ Container cass1  Started
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass2  Starting
+ Container cass2  Started
+ Container cass2  Waiting
+ Container cass2  Healthy
+ Container cass3  Starting
+ Container cass3  Started
+ Container cass3  Waiting
+ Container cass3  Healthy
+ Container cass4  Starting
+ Container cass4  Started
+ Container cass4  Waiting
+ Container cass4  Healthy
+ Container cass5  Starting
+ Container cass5  Started
+ Container cass2  Waiting
+ Container cass3  Waiting
+ Container cass4  Waiting
+ Container cass5  Waiting
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass2  Healthy
+ Container cass3  Healthy
+ Container cass4  Healthy
+ Container cass5  Healthy
+== waiting for 5 x UN 
+Datacenter: DC1
+===============
+Status=Up/Down
+|/ State=Normal/Leaving/Joining/Moving
+--  Address     Load        Tokens  Owns (effective)  Host ID                               Rack
+UN  172.18.0.6  114.61 KiB  16      37.0%             0a1b19e4-1794-4a34-9607-d82eed402ef2  RAC1
+UN  172.18.0.3  85.17 KiB   16      38.1%             9993c032-1341-412d-bbde-6df18f390cc6  RAC1
+UN  172.18.0.4  80.05 KiB   16      43.2%             8524f803-52e6-4d25-a12a-c006dd385d47  RAC1
+UN  172.18.0.2  119.83 KiB  16      36.8%             f80a11ee-1654-489d-b19c-d69be0000a44  RAC1
+UN  172.18.0.5  85.09 KiB   16      44.9%             3de2d532-b1c5-4960-84a4-ee5be21f873e  RAC1
+
+== keyspace ycsb RF=5, consistency QUORUM
+-- skip 5n workload_custom rep1 (already done)
+-- skip 5n workload_custom rep2 (already done)
+-- 5n workload_custom rep3: load
+-- 5n workload_custom rep3: run
+-- 5n workload_custom rep4: load
+-- 5n workload_custom rep4: run
+-- 5n workload_custom rep5: load
+-- 5n workload_custom rep5: run
+-- 5n workload_custom rep6: load
+-- 5n workload_custom rep6: run
+-- 5n workload_custom rep7: load
+-- 5n workload_custom rep7: run
+YCSB reported failed operations: /home/tranvo1233/SAAD_Assignment2/cassandra/../results/raw/cassandra_5n_workload_custom_rep7_run.log.tmp
+[READ], Return=OK, 5888
+[INSERT], Return=OK, 93150
+[INSERT], Return=ERROR, 1
+[SCAN], Return=OK, 961
+run_cassandra.sh FAILED (nodes=5 workload=workload_custom rep=7); see results/raw/
+== 5-node ring: bring up (nodes join one at a time, can take several minutes)
+ Container cass1  Creating
+ Container cass1  Created
+ Container cass2  Creating
+ Container cass2  Created
+ Container cass3  Creating
+ Container cass3  Created
+ Container cass4  Creating
+ Container cass4  Created
+ Container cass5  Creating
+ Container cass5  Created
+ Container cass1  Starting
+ Container cass1  Started
+ Container cass1  Waiting
+ Container cass1  Healthy
+ Container cass2  Starting
+ Container cass2  Started
+ Container cass2  Waiting
+ Container cass2  Healthy
+ Container cass3  Starting
+ Container cass3  Started
+ Container cass3  Waiting
+ Container cass3  Healthy
+ Container cass4  Starting
+ Container cass4  Started
+ Container cass4  Waiting
+ Container cass4  Healthy
+ Container cass5  Starting
+ Container cass5  Started
+ Container cass1  Waiting
+ Container cass2  Waiting
+ Container cass3  Waiting
+ Container cass4  Waiting
+ Container cass5  Waiting
+ Container cass1  Healthy
+ Container cass4  Healthy
+ Container cass2  Healthy
+ Container cass3  Healthy
+ Container cass5  Healthy
+== waiting for 5 x UN 
+Datacenter: DC1
+===============
+Status=Up/Down
+|/ State=Normal/Leaving/Joining/Moving
+--  Address     Load        Tokens  Owns (effective)  Host ID                               Rack
+UN  172.18.0.6  119.66 KiB  16      37.0%             c3af949c-77da-45ae-b77e-221605091837  RAC1
+UN  172.18.0.3  80.01 KiB   16      38.1%             11ab4dd5-298b-4671-b7da-25d56fa072e5  RAC1
+UN  172.18.0.4  80.04 KiB   16      43.2%             db26b182-fbfb-438b-8cbb-b0709428e5dc  RAC1
+UN  172.18.0.2  119.81 KiB  16      36.8%             753d6c28-3da5-44db-b497-89fc5f838a06  RAC1
+UN  172.18.0.5  80.04 KiB   16      44.9%             ba270ef9-8698-4ecd-bb09-ead66421fa40  RAC1
+
+== keyspace ycsb RF=5, consistency QUORUM
+-- skip 5n workload_custom rep1 (already done)
+-- skip 5n workload_custom rep2 (already done)
+-- skip 5n workload_custom rep3 (already done)
+-- skip 5n workload_custom rep4 (already done)
+-- skip 5n workload_custom rep5 (already done)
+-- skip 5n workload_custom rep6 (already done)
+-- skip 5n workload_custom rep7 (already done)
+-- 5n workload_custom rep8: load
+-- 5n workload_custom rep8: run
+-- 5n workload_custom rep9: load
+-- 5n workload_custom rep9: run
+-- 5n workload_custom rep10: load
+-- 5n workload_custom rep10: run
+WARNING: 1 failed op(s) tolerated (MAX_FAILED_OPS=10): /home/tranvo1233/SAAD_Assignment2/cassandra/../results/raw/cassandra_5n_workload_custom_rep10_run.log.tmp
+ Container cass5  Stopping
+ Container cass5  Stopped
+ Container cass5  Removing
+ Container cass5  Removed
+ Container cass4  Stopping
+ Container cass4  Stopped
+ Container cass4  Removing
+ Container cass4  Removed
+ Container cass3  Stopping
+ Container cass3  Stopped
+ Container cass3  Removing
+ Container cass3  Removed
+ Container cass2  Stopping
+ Container cass2  Stopped
+ Container cass2  Removing
+ Container cass2  Removed
+ Container cass1  Stopping
+ Container cass1  Stopped
+ Container cass1  Removing
+ Container cass1  Removed
+== done; CSV: /home/tranvo1233/SAAD_Assignment2/cassandra/../results/cassandra_results.csv

@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 852
-[OVERALL], Throughput(ops/sec), 117370.89201877934
-[TOTAL_GCS_G1_Young_Generation], Count, 7
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 31
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 3.6384976525821595
+[OVERALL], RunTime(ms), 2345
+[OVERALL], Throughput(ops/sec), 42643.923240938166
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 34
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.4498933901918978
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 7
-[TOTAL_GC_TIME], Time(ms), 31
-[TOTAL_GC_TIME_%], Time(%), 3.6384976525821595
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 34
+[TOTAL_GC_TIME_%], Time(%), 1.4498933901918978
 [READ], Operations, 100000
-[READ], AverageLatency(us), 120.19761
-[READ], MinLatency(us), 14
-[READ], MaxLatency(us), 20143
-[READ], 95thPercentileLatency(us), 197
-[READ], 99thPercentileLatency(us), 479
+[READ], AverageLatency(us), 364.61025
+[READ], MinLatency(us), 65
+[READ], MaxLatency(us), 13343
+[READ], 95thPercentileLatency(us), 535
+[READ], 99thPercentileLatency(us), 731
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 48.75
-[CLEANUP], MinLatency(us), 10
-[CLEANUP], MaxLatency(us), 418
-[CLEANUP], 95thPercentileLatency(us), 58
-[CLEANUP], 99thPercentileLatency(us), 418
+[CLEANUP], AverageLatency(us), 72.25
+[CLEANUP], MinLatency(us), 21
+[CLEANUP], MaxLatency(us), 653
+[CLEANUP], 95thPercentileLatency(us), 49
+[CLEANUP], 99thPercentileLatency(us), 653

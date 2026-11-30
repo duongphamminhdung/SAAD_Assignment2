@@ -4,11 +4,6 @@ YCSB Client 0.17.0
 
 Loading workload...
 Starting test.
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
@@ -21,34 +16,39 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 53639
-[OVERALL], Throughput(ops/sec), 1864.3151438319132
-[TOTAL_GCS_G1_Young_Generation], Count, 38
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 161
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.30015473815693805
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+[OVERALL], RunTime(ms), 159196
+[OVERALL], Throughput(ops/sec), 628.156486343878
+[TOTAL_GCS_G1_Young_Generation], Count, 18
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 275
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.17274303374456643
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 38
-[TOTAL_GC_TIME], Time(ms), 161
-[TOTAL_GC_TIME_%], Time(%), 0.30015473815693805
-[READ], Operations, 50036
-[READ], AverageLatency(us), 1389.6529498760892
-[READ], MinLatency(us), 57
-[READ], MaxLatency(us), 63199
-[READ], 95thPercentileLatency(us), 3859
-[READ], 99thPercentileLatency(us), 8919
-[READ], Return=OK, 50036
+[TOTAL_GCs], Count, 18
+[TOTAL_GC_TIME], Time(ms), 275
+[TOTAL_GC_TIME_%], Time(%), 0.17274303374456643
+[READ], Operations, 49974
+[READ], AverageLatency(us), 3115.9926161604035
+[READ], MinLatency(us), 149
+[READ], MaxLatency(us), 300031
+[READ], 95thPercentileLatency(us), 7243
+[READ], 99thPercentileLatency(us), 88959
+[READ], Return=OK, 49974
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 1067.0
-[CLEANUP], MinLatency(us), 1
-[CLEANUP], MaxLatency(us), 16991
-[CLEANUP], 95thPercentileLatency(us), 37
-[CLEANUP], 99thPercentileLatency(us), 16991
-[UPDATE], Operations, 49964
-[UPDATE], AverageLatency(us), 15367.68759506845
-[UPDATE], MinLatency(us), 1796
-[UPDATE], MaxLatency(us), 391167
-[UPDATE], 95thPercentileLatency(us), 51839
-[UPDATE], 99thPercentileLatency(us), 135551
-[UPDATE], Return=OK, 49964
+[CLEANUP], AverageLatency(us), 865.9375
+[CLEANUP], MinLatency(us), 3
+[CLEANUP], MaxLatency(us), 13791
+[CLEANUP], 95thPercentileLatency(us), 13
+[CLEANUP], 99thPercentileLatency(us), 13791
+[UPDATE], Operations, 50026
+[UPDATE], AverageLatency(us), 47180.21830648063
+[UPDATE], MinLatency(us), 3800
+[UPDATE], MaxLatency(us), 1457151
+[UPDATE], 95thPercentileLatency(us), 287999
+[UPDATE], 99thPercentileLatency(us), 501759
+[UPDATE], Return=OK, 50026

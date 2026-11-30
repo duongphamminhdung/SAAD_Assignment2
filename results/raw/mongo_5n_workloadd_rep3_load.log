@@ -4,12 +4,8 @@ YCSB Client 0.17.0
 
 Loading workload...
 Starting test.
-mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majorityDBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-
-DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+mongo client connection created with mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
@@ -21,27 +17,31 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 45525
-[OVERALL], Throughput(ops/sec), 2196.595277320154
-[TOTAL_GCS_G1_Young_Generation], Count, 31
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 172
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.37781438769906645
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+[OVERALL], RunTime(ms), 194513
+[OVERALL], Throughput(ops/sec), 514.1044557433179
+[TOTAL_GCS_G1_Young_Generation], Count, 14
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 253
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.13006842730305943
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 31
-[TOTAL_GC_TIME], Time(ms), 172
-[TOTAL_GC_TIME_%], Time(%), 0.37781438769906645
+[TOTAL_GCs], Count, 14
+[TOTAL_GC_TIME], Time(ms), 253
+[TOTAL_GC_TIME_%], Time(%), 0.13006842730305943
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 587.125
-[CLEANUP], MinLatency(us), 1
-[CLEANUP], MaxLatency(us), 9343
-[CLEANUP], 95thPercentileLatency(us), 25
-[CLEANUP], 99thPercentileLatency(us), 9343
+[CLEANUP], AverageLatency(us), 1380.375
+[CLEANUP], MinLatency(us), 3
+[CLEANUP], MaxLatency(us), 21919
+[CLEANUP], 95thPercentileLatency(us), 93
+[CLEANUP], 99thPercentileLatency(us), 21919
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 7180.30804
-[INSERT], MinLatency(us), 1692
-[INSERT], MaxLatency(us), 240127
-[INSERT], 95thPercentileLatency(us), 11519
-[INSERT], 99thPercentileLatency(us), 21823
+[INSERT], AverageLatency(us), 30989.90948
+[INSERT], MinLatency(us), 4456
+[INSERT], MaxLatency(us), 1046527
+[INSERT], 95thPercentileLatency(us), 59295
+[INSERT], 99thPercentileLatency(us), 400383
 [INSERT], Return=OK, 100000

@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 833
-[OVERALL], Throughput(ops/sec), 120048.01920768307
-[TOTAL_GCS_G1_Young_Generation], Count, 8
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 35
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 4.201680672268908
+[OVERALL], RunTime(ms), 2434
+[OVERALL], Throughput(ops/sec), 41084.63434675431
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 26
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.0682004930156122
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 8
-[TOTAL_GC_TIME], Time(ms), 35
-[TOTAL_GC_TIME_%], Time(%), 4.201680672268908
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 26
+[TOTAL_GC_TIME_%], Time(%), 1.0682004930156122
 [READ], Operations, 100000
-[READ], AverageLatency(us), 120.77106
-[READ], MinLatency(us), 13
-[READ], MaxLatency(us), 12847
-[READ], 95thPercentileLatency(us), 189
-[READ], 99thPercentileLatency(us), 577
+[READ], AverageLatency(us), 377.05115
+[READ], MinLatency(us), 40
+[READ], MaxLatency(us), 13967
+[READ], 95thPercentileLatency(us), 576
+[READ], 99thPercentileLatency(us), 796
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 42.9375
-[CLEANUP], MinLatency(us), 12
-[CLEANUP], MaxLatency(us), 398
-[CLEANUP], 95thPercentileLatency(us), 45
-[CLEANUP], 99thPercentileLatency(us), 398
+[CLEANUP], AverageLatency(us), 126.0
+[CLEANUP], MinLatency(us), 28
+[CLEANUP], MaxLatency(us), 689
+[CLEANUP], 95thPercentileLatency(us), 607
+[CLEANUP], 99thPercentileLatency(us), 689

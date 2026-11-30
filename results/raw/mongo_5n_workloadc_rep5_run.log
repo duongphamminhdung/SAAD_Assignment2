@@ -21,27 +21,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 5325
-[OVERALL], Throughput(ops/sec), 18779.342723004695
-[TOTAL_GCS_G1_Young_Generation], Count, 37
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 77
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.4460093896713615
+[OVERALL], RunTime(ms), 14023
+[OVERALL], Throughput(ops/sec), 7131.141695785495
+[TOTAL_GCS_G1_Young_Generation], Count, 18
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 127
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.9056549953647578
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 37
-[TOTAL_GC_TIME], Time(ms), 77
-[TOTAL_GC_TIME_%], Time(%), 1.4460093896713615
+[TOTAL_GCs], Count, 18
+[TOTAL_GC_TIME], Time(ms), 127
+[TOTAL_GC_TIME_%], Time(%), 0.9056549953647578
 [READ], Operations, 100000
-[READ], AverageLatency(us), 771.86467
-[READ], MinLatency(us), 63
-[READ], MaxLatency(us), 102463
-[READ], 95thPercentileLatency(us), 2127
-[READ], 99thPercentileLatency(us), 4311
+[READ], AverageLatency(us), 2141.44386
+[READ], MinLatency(us), 144
+[READ], MaxLatency(us), 110719
+[READ], 95thPercentileLatency(us), 1854
+[READ], 99thPercentileLatency(us), 74367
 [READ], Return=OK, 100000
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 552.0
-[CLEANUP], MinLatency(us), 0
-[CLEANUP], MaxLatency(us), 8815
-[CLEANUP], 95thPercentileLatency(us), 11
-[CLEANUP], 99thPercentileLatency(us), 8815
+[CLEANUP], AverageLatency(us), 649.5625
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 10343
+[CLEANUP], 95thPercentileLatency(us), 13
+[CLEANUP], 99thPercentileLatency(us), 10343

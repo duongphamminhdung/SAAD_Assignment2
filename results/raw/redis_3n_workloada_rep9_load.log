@@ -20,27 +20,27 @@ DBWrapper: report latency for each error is false and specific error codes to tr
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
 DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
-[OVERALL], RunTime(ms), 2054
-[OVERALL], Throughput(ops/sec), 48685.49172346641
-[TOTAL_GCS_G1_Young_Generation], Count, 13
-[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 41
-[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 1.9961051606621225
+[OVERALL], RunTime(ms), 5927
+[OVERALL], Throughput(ops/sec), 16871.941960519656
+[TOTAL_GCS_G1_Young_Generation], Count, 7
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 21
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.35431078117091275
 [TOTAL_GCS_G1_Old_Generation], Count, 0
 [TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
 [TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
-[TOTAL_GCs], Count, 13
-[TOTAL_GC_TIME], Time(ms), 41
-[TOTAL_GC_TIME_%], Time(%), 1.9961051606621225
+[TOTAL_GCs], Count, 7
+[TOTAL_GC_TIME], Time(ms), 21
+[TOTAL_GC_TIME_%], Time(%), 0.35431078117091275
 [CLEANUP], Operations, 16
-[CLEANUP], AverageLatency(us), 60.1875
-[CLEANUP], MinLatency(us), 11
-[CLEANUP], MaxLatency(us), 669
-[CLEANUP], 95thPercentileLatency(us), 50
-[CLEANUP], 99thPercentileLatency(us), 669
+[CLEANUP], AverageLatency(us), 95.625
+[CLEANUP], MinLatency(us), 31
+[CLEANUP], MaxLatency(us), 744
+[CLEANUP], 95thPercentileLatency(us), 100
+[CLEANUP], 99thPercentileLatency(us), 744
 [INSERT], Operations, 100000
-[INSERT], AverageLatency(us), 317.30354
-[INSERT], MinLatency(us), 56
-[INSERT], MaxLatency(us), 13823
-[INSERT], 95thPercentileLatency(us), 476
-[INSERT], 99thPercentileLatency(us), 1118
+[INSERT], AverageLatency(us), 937.04136
+[INSERT], MinLatency(us), 279
+[INSERT], MaxLatency(us), 12423
+[INSERT], 95thPercentileLatency(us), 1190
+[INSERT], 99thPercentileLatency(us), 1466
 [INSERT], Return=OK, 100000
