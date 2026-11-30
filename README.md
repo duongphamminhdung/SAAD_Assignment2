@@ -25,6 +25,7 @@ workloads/   custom workload (IoT telemetry) + the 3 candidates
 results/     CSVs, raw YCSB logs, commands.txt   (appendix evidence)
 results/analysis/  tables (md/tex), figures (pdf/png), checks.txt, raw values
 analysis/    analyze.py: mean + 95% CI tables, figures, raw-values appendix table
+paper/       LaTeX sources: IEEE paper + appendix document + build.sh (see paper/README.md)
 ```
 
 ## Shared experiment protocol — identical for all three databases

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Throughput (ops/s), mean $\pm$ 95\% CI half-width over the repetitions}
+\label{tab:throughput}
+\begin{tabular}{lrrrrrr}
+\hline
+DB (nodes) & A & B & C & D & E & workload\_custom \\
+\hline
+MongoDB (3n) & 1,547 $\pm$ 32 & 4,737 $\pm$ 353 & 7,116 $\pm$ 348 & 5,510 $\pm$ 50 & 2,982 $\pm$ 98 & 994 $\pm$ 214 \\
+MongoDB (5n) & 694 $\pm$ 155 & 3,007 $\pm$ 1,025 & 5,735 $\pm$ 1,783 & 3,535 $\pm$ 972 & 1,629 $\pm$ 594 & 544 $\pm$ 180 \\
+Redis (3n) & 34,964 $\pm$ 2,344 & 37,003 $\pm$ 1,470 & 43,342 $\pm$ 1,128 & 30,922 $\pm$ 3,519 & 862 $\pm$ 13 & 12,497 $\pm$ 1,435 \\
+Redis (5n) & 22,790 $\pm$ 5,110 & 26,776 $\pm$ 7,174 & 35,997 $\pm$ 6,292 & 27,349 $\pm$ 4,828 & 727 $\pm$ 58 & 9,410 $\pm$ 1,015 \\
+Cassandra (3n) & 2,571 $\pm$ 183 & 2,164 $\pm$ 291 & 2,478 $\pm$ 154 & 2,664 $\pm$ 125 & 579 $\pm$ 53 & 2,519 $\pm$ 221 \\
+Cassandra (5n) & 2,254 $\pm$ 203 & 1,835 $\pm$ 114 & 2,281 $\pm$ 251 & 2,389 $\pm$ 146 & 486 $\pm$ 20 & 1,981 $\pm$ 156 \\
+\hline
+\end{tabular}
+\end{table*}

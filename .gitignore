@@ -21,6 +21,8 @@ kaggle.json
 # --- Guard: course PDFs must NOT land in this repo ---
 # (course files live one level up; remove this line only if we decide to
 #  store built deliverables like the final paper PDF here)
+# Exception: results/analysis/fig_*.pdf were force-added once (git add -f) —
+#  paper/ includes them via \includegraphics; they stay tracked afterwards.
 *.pdf
 
 # --- Scratch / transient files ---
@@ -34,3 +36,5 @@ scratch/
 
 # --- Local agent/working notes (task context, status) — never committed ---
 context/
+.claude/
+CLAUDE-activeContext.md

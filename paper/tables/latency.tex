@@ -1,0 +1,84 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Latency per operation type (µs), mean $\pm$ 95\% CI half-width}
+\label{tab:latency}
+\begin{tabular}{lrrrrr}
+\hline
+DB (nodes) & Workload & Operation & Avg (µs) & p95 (µs) & p99 (µs) \\
+\hline
+MongoDB (3n) & A & READ & 918 $\pm$ 140 & 966 $\pm$ 121 & 9,779 $\pm$ 6,964 \\
+MongoDB (3n) & A & UPDATE & 19,366 $\pm$ 468 & 36,287 $\pm$ 6,649 & 137,433 $\pm$ 19,726 \\
+MongoDB (3n) & B & READ & 1,716 $\pm$ 200 & 1,248 $\pm$ 151 & 61,250 $\pm$ 4,331 \\
+MongoDB (3n) & B & UPDATE & 32,803 $\pm$ 1,954 & 78,130 $\pm$ 2,321 & 149,612 $\pm$ 30,631 \\
+MongoDB (3n) & C & READ & 2,163 $\pm$ 101 & 1,741 $\pm$ 171 & 75,487 $\pm$ 1,463 \\
+MongoDB (3n) & D & READ & 1,150 $\pm$ 16 & 873 $\pm$ 24 & 49,020 $\pm$ 729 \\
+MongoDB (3n) & D & INSERT & 33,332 $\pm$ 521 & 73,695 $\pm$ 410 & 79,711 $\pm$ 808 \\
+MongoDB (3n) & E & INSERT & 45,101 $\pm$ 1,024 & 87,999 $\pm$ 904 & 98,181 $\pm$ 2,773 \\
+MongoDB (3n) & E & SCAN & 3,114 $\pm$ 171 & 3,500 $\pm$ 762 & 67,084 $\pm$ 1,493 \\
+MongoDB (3n) & workload\_custom & READ & 1,856 $\pm$ 562 & 4,287 $\pm$ 2,333 & 36,035 $\pm$ 19,577 \\
+MongoDB (3n) & workload\_custom & INSERT & 18,083 $\pm$ 3,430 & 75,175 $\pm$ 39,772 & 186,793 $\pm$ 73,669 \\
+MongoDB (3n) & workload\_custom & SCAN & 2,551 $\pm$ 825 & 6,400 $\pm$ 4,161 & 44,401 $\pm$ 24,434 \\
+MongoDB (5n) & A & READ & 2,788 $\pm$ 438 & 6,471 $\pm$ 1,277 & 79,492 $\pm$ 18,289 \\
+MongoDB (5n) & A & UPDATE & 44,948 $\pm$ 5,660 & 251,596 $\pm$ 51,286 & 465,221 $\pm$ 92,418 \\
+MongoDB (5n) & B & READ & 4,372 $\pm$ 2,963 & 29,002 $\pm$ 31,379 & 88,274 $\pm$ 37,657 \\
+MongoDB (5n) & B & UPDATE & 58,103 $\pm$ 13,473 & 178,713 $\pm$ 108,041 & 290,457 $\pm$ 141,517 \\
+MongoDB (5n) & C & READ & 3,981 $\pm$ 2,601 & 19,494 $\pm$ 26,465 & 82,533 $\pm$ 10,140 \\
+MongoDB (5n) & D & READ & 3,345 $\pm$ 2,709 & 19,482 $\pm$ 27,378 & 69,980 $\pm$ 23,689 \\
+MongoDB (5n) & D & INSERT & 53,279 $\pm$ 14,173 & 144,370 $\pm$ 96,299 & 212,537 $\pm$ 145,519 \\
+MongoDB (5n) & E & INSERT & 71,016 $\pm$ 10,200 & 204,005 $\pm$ 83,303 & 296,421 $\pm$ 116,406 \\
+MongoDB (5n) & E & SCAN & 9,342 $\pm$ 4,208 & 54,040 $\pm$ 35,137 & 137,865 $\pm$ 49,133 \\
+MongoDB (5n) & workload\_custom & READ & 2,158 $\pm$ 502 & 8,449 $\pm$ 3,710 & 29,162 $\pm$ 10,538 \\
+MongoDB (5n) & workload\_custom & INSERT & 36,563 $\pm$ 9,329 & 209,113 $\pm$ 87,912 & 321,253 $\pm$ 109,544 \\
+MongoDB (5n) & workload\_custom & SCAN & 3,386 $\pm$ 856 & 13,482 $\pm$ 5,909 & 49,059 $\pm$ 20,762 \\
+Redis (3n) & A & READ & 452 $\pm$ 29 & 665 $\pm$ 64 & 926 $\pm$ 108 \\
+Redis (3n) & A & UPDATE & 446 $\pm$ 29 & 658 $\pm$ 69 & 919 $\pm$ 118 \\
+Redis (3n) & B & READ & 422 $\pm$ 17 & 590 $\pm$ 31 & 823 $\pm$ 75 \\
+Redis (3n) & B & UPDATE & 442 $\pm$ 18 & 626 $\pm$ 33 & 854 $\pm$ 74 \\
+Redis (3n) & C & READ & 360 $\pm$ 10 & 492 $\pm$ 11 & 642 $\pm$ 19 \\
+Redis (3n) & D & READ & 488 $\pm$ 54 & 734 $\pm$ 111 & 1,144 $\pm$ 262 \\
+Redis (3n) & D & INSERT & 1,030 $\pm$ 118 & 1,511 $\pm$ 237 & 2,323 $\pm$ 547 \\
+Redis (3n) & E & INSERT & 873 $\pm$ 12 & 1,183 $\pm$ 30 & 1,445 $\pm$ 46 \\
+Redis (3n) & E & SCAN & 19,388 $\pm$ 296 & 37,100 $\pm$ 568 & 43,362 $\pm$ 920 \\
+Redis (3n) & workload\_custom & READ & 637 $\pm$ 84 & 1,576 $\pm$ 946 & 4,087 $\pm$ 1,495 \\
+Redis (3n) & workload\_custom & INSERT & 1,271 $\pm$ 163 & 3,166 $\pm$ 1,982 & 8,070 $\pm$ 2,951 \\
+Redis (3n) & workload\_custom & SCAN & 7,203 $\pm$ 832 & 13,121 $\pm$ 1,611 & 48,985 $\pm$ 22,958 \\
+Redis (5n) & A & READ & 758 $\pm$ 189 & 2,606 $\pm$ 1,619 & 4,594 $\pm$ 2,727 \\
+Redis (5n) & A & UPDATE & 745 $\pm$ 185 & 2,562 $\pm$ 1,586 & 4,529 $\pm$ 2,697 \\
+Redis (5n) & B & READ & 670 $\pm$ 188 & 2,550 $\pm$ 1,450 & 4,198 $\pm$ 2,600 \\
+Redis (5n) & B & UPDATE & 741 $\pm$ 217 & 2,818 $\pm$ 1,621 & 4,706 $\pm$ 2,903 \\
+Redis (5n) & C & READ & 465 $\pm$ 105 & 1,368 $\pm$ 949 & 2,169 $\pm$ 1,704 \\
+Redis (5n) & D & READ & 569 $\pm$ 110 & 1,426 $\pm$ 1,061 & 3,474 $\pm$ 1,950 \\
+Redis (5n) & D & INSERT & 1,223 $\pm$ 239 & 3,082 $\pm$ 2,383 & 7,174 $\pm$ 4,080 \\
+Redis (5n) & E & INSERT & 1,151 $\pm$ 136 & 1,486 $\pm$ 156 & 9,519 $\pm$ 4,663 \\
+Redis (5n) & E & SCAN & 23,318 $\pm$ 2,388 & 39,621 $\pm$ 1,375 & 164,665 $\pm$ 81,846 \\
+Redis (5n) & workload\_custom & READ & 836 $\pm$ 76 & 1,302 $\pm$ 122 & 7,369 $\pm$ 2,196 \\
+Redis (5n) & workload\_custom & INSERT & 1,677 $\pm$ 156 & 2,466 $\pm$ 246 & 14,625 $\pm$ 4,421 \\
+Redis (5n) & workload\_custom & SCAN & 9,429 $\pm$ 894 & 15,060 $\pm$ 705 & 93,647 $\pm$ 31,097 \\
+Cassandra (3n) & A & READ & 7,263 $\pm$ 604 & 50,450 $\pm$ 5,228 & 81,292 $\pm$ 5,135 \\
+Cassandra (3n) & A & UPDATE & 4,284 $\pm$ 401 & 24,165 $\pm$ 5,018 & 61,141 $\pm$ 5,324 \\
+Cassandra (3n) & B & READ & 7,374 $\pm$ 1,637 & 55,327 $\pm$ 11,250 & 92,991 $\pm$ 21,296 \\
+Cassandra (3n) & B & UPDATE & 5,068 $\pm$ 1,455 & 26,028 $\pm$ 13,565 & 73,557 $\pm$ 21,375 \\
+Cassandra (3n) & C & READ & 6,013 $\pm$ 384 & 45,724 $\pm$ 3,085 & 76,613 $\pm$ 3,466 \\
+Cassandra (3n) & D & READ & 5,627 $\pm$ 282 & 38,981 $\pm$ 3,616 & 69,042 $\pm$ 2,357 \\
+Cassandra (3n) & D & INSERT & 3,843 $\pm$ 304 & 16,434 $\pm$ 2,737 & 53,829 $\pm$ 5,634 \\
+Cassandra (3n) & E & INSERT & 11,300 $\pm$ 1,074 & 68,149 $\pm$ 2,940 & 108,159 $\pm$ 20,936 \\
+Cassandra (3n) & E & SCAN & 28,386 $\pm$ 3,280 & 91,500 $\pm$ 7,941 & 255,410 $\pm$ 68,029 \\
+Cassandra (3n) & workload\_custom & READ & 9,280 $\pm$ 1,151 & 49,778 $\pm$ 5,917 & 88,921 $\pm$ 6,346 \\
+Cassandra (3n) & workload\_custom & INSERT & 5,620 $\pm$ 600 & 32,612 $\pm$ 4,758 & 67,429 $\pm$ 5,167 \\
+Cassandra (3n) & workload\_custom & SCAN & 13,659 $\pm$ 1,648 & 59,737 $\pm$ 6,720 & 114,252 $\pm$ 13,109 \\
+Cassandra (5n) & A & READ & 8,838 $\pm$ 926 & 49,730 $\pm$ 5,120 & 82,713 $\pm$ 5,200 \\
+Cassandra (5n) & A & UPDATE & 4,444 $\pm$ 383 & 19,315 $\pm$ 4,494 & 56,069 $\pm$ 4,215 \\
+Cassandra (5n) & B & READ & 8,375 $\pm$ 536 & 46,601 $\pm$ 4,359 & 81,695 $\pm$ 4,889 \\
+Cassandra (5n) & B & UPDATE & 4,816 $\pm$ 261 & 19,129 $\pm$ 3,254 & 56,809 $\pm$ 2,030 \\
+Cassandra (5n) & C & READ & 6,622 $\pm$ 801 & 38,401 $\pm$ 6,983 & 71,445 $\pm$ 7,292 \\
+Cassandra (5n) & D & READ & 6,359 $\pm$ 410 & 37,897 $\pm$ 4,811 & 66,300 $\pm$ 3,501 \\
+Cassandra (5n) & D & INSERT & 3,606 $\pm$ 199 & 11,035 $\pm$ 2,501 & 45,359 $\pm$ 5,061 \\
+Cassandra (5n) & E & INSERT & 10,950 $\pm$ 614 & 53,916 $\pm$ 2,941 & 90,098 $\pm$ 8,787 \\
+Cassandra (5n) & E & SCAN & 33,452 $\pm$ 1,303 & 91,250 $\pm$ 2,428 & 247,282 $\pm$ 15,183 \\
+Cassandra (5n) & workload\_custom & READ & 15,377 $\pm$ 2,104 & 62,985 $\pm$ 4,456 & 96,959 $\pm$ 16,816 \\
+Cassandra (5n) & workload\_custom & INSERT & 6,933 $\pm$ 609 & 36,545 $\pm$ 4,146 & 64,873 $\pm$ 5,952 \\
+Cassandra (5n) & workload\_custom & SCAN & 20,162 $\pm$ 3,130 & 70,930 $\pm$ 6,670 & 108,825 $\pm$ 20,581 \\
+\hline
+\end{tabular}
+\end{table*}
