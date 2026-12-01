@@ -1,6 +1,6 @@
 Throughput (ops/s), mean ± 95% CI half-width over the repetitions
 
-| DB (nodes) | A | B | C | D | E | workload_custom |
+| DB (nodes) | A | B | C | D | E | Custom (IoT) |
 |---|---|---|---|---|---|---|
 | MongoDB (3n) | 1,547 ± 32 | 4,737 ± 353 | 7,116 ± 348 | 5,510 ± 50 | 2,982 ± 98 | 994 ± 214 |
 | MongoDB (5n) | 694 ± 155 | 3,007 ± 1,025 | 5,735 ± 1,783 | 3,535 ± 972 | 1,629 ± 594 | 544 ± 180 |

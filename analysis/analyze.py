@@ -56,9 +56,11 @@ THROUGHPUT = ("OVERALL", "Throughput(ops/sec)")
 
 
 def wl_label(w: str) -> str:
-    """workloada -> A; anything else (custom workload) keeps its name."""
+    """workloada -> A; the custom workload gets a readable label; anything else keeps its name."""
     if w.startswith("workload") and len(w) == len("workload") + 1:
         return w[-1].upper()
+    if w == "workload_custom":
+        return "Custom (IoT)"
     return w
 
 

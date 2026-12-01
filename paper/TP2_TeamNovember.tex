@@ -40,7 +40,7 @@
 \title{One Host, Three Data Models: A YCSB Comparison of MongoDB, Redis and Apache Cassandra on 3- and 5-Node Container Clusters}
 
 \author{\IEEEauthorblockN{Pham Minh Dung Duong, The An Nguyen, Thanh Nghiep Quan, Tran Vo}
-\IEEEauthorblockA{Dept. of Computer and Software Engineering, \'Ecole Polytechnique de Montr\'eal, Montr\'eal, QC, Canada\\
+\IEEEauthorblockA{Dept. of Computer Engineering and Software Engineering, \'Ecole Polytechnique de Montr\'eal, Montr\'eal, QC, Canada\\
 \fillme{e-mail addresses}}}
 
 \maketitle
@@ -263,8 +263,8 @@ All experiments ran on a single Linux machine (\fillme{CPU, RAM, OS, Docker vers
 Docker. Each database node is one container on a user-defined bridge network (\texttt{tp2-net});
 YCSB~0.17.0 runs in a separate \texttt{eclipse-temurin:11-jre} container on the same network,
 so the client and all nodes share the host's CPUs and memory. Every database container is capped
-at 2~CPUs and 2~GB of RAM (\texttt{deploy.resources.limits}) in all configurations, so that
-adding a node adds replication work but no hardware.
+at 2~CPUs and 2~GB of RAM (\texttt{deploy.resources.limits}) in all configurations, whereas the
+YCSB client container has no limit; adding a node therefore adds replication work but no hardware.
 
 Table~\ref{tab:deploy} summarizes the deployment of each system. Two configurations were tested
 per database: 3 nodes and 5 nodes. Each repetition wipes the data, runs the YCSB \emph{load}
@@ -387,11 +387,12 @@ about 6--8 times MongoDB (4\,700--7\,100~ops/s) and 12--18 times Cassandra
 1.1--2.2~ms for MongoDB and 5.6--7.4~ms for Cassandra. Redis serves a read from memory with no
 disk access and no cross-node coordination, and its replication is asynchronous, so replicas add
 no latency to the client's request. MongoDB reads from the primary only, so the replica set
-costs nothing on a read; the 100\,000 records (about 100~MB) fit in WiredTiger's cache, and
-its 1--2~ms are those of a B-tree lookup and BSON decoding in a 2-CPU container. Cassandra is slowed twice over: a
+costs nothing on a read; the 100~MB data set is cache-resident, and its 1--2~ms are those of a
+B-tree lookup and BSON decoding in a 2-CPU container. Cassandra is slowed twice over: a
 \texttt{QUORUM} read waits for two of three replicas, and reads may visit several SSTables. Its tail is also
-heavy (p95 read latency 39--55~ms against 6--7~ms on average), which we attribute to JVM
-garbage collection and compaction running inside the same 2-CPU, 2-GB container.
+heavy (p95 read latency 39--55~ms against 6--7~ms on average), which is consistent with JVM
+garbage collection and compaction in the same 2-CPU, 2-GB container, though we recorded no
+server-side metrics.
 
 \subsection{Update- and Insert-Heavy Workloads (A, E, Custom)}
 H2 and H3 hold. On the update-heavy workload A, Redis still leads (35\,000~ops/s),
@@ -418,40 +419,39 @@ H4 holds: no system benefits from two extra nodes when the host is fixed.
 Throughput drops by 19--55\% for MongoDB (from $-19\%$ on C to $-55\%$ on A), 12--35\% for Redis
 ($-12\%$ on D to $-35\%$ on A) and 8--21\% for Cassandra ($-8\%$ on C to $-21\%$ on the IoT
 workload); on A--E the 95\% intervals of the 5-node runs are up to 19 times wider for MongoDB
-(workload D) and up to 6 times wider for Redis, a sign of contention. The penalty is largest for MongoDB because
+(workload D) and up to 6 times wider for Redis, consistent with contention. The penalty is largest for MongoDB because
 each \texttt{w=majority} write now needs three journaling members instead of two: average update
 latency grows from 19 to 45~ms on A and its 95th percentile from 36 to 252~ms. Redis's master
 loses 12--35\% because it must also stream every write to four replicas instead of two while
 sharing the same CPUs. Cassandra is the least affected: its throughput drops by 8--21\%, its read
 latency hardly moves (6.0 to 6.6~ms on C) and several of its p95 write latencies even improve,
-which we attribute to a lower per-node load that compensates for the larger quorum.
+which may reflect a lower per-node load that outweighs the larger quorum.
 
 \subsection{Hypotheses Revisited}
 All five hypotheses hold. On reads and scans (H1, H3) the order was the predicted one, with
 Redis 36 to 50 times below its own read rate on scans; on writes (H2) Cassandra is ahead of
 MongoDB; from 3 to 5 nodes (H4) every system loses throughput, MongoDB most and Cassandra
-least; and on the IoT workload (H5) the Cassandra-to-MongoDB ratio rises from 1.7 (A) to 2.5
-and Redis's lead over the second system falls from 14$\times$ to 5$\times$. The largest single
+least; and on the IoT workload (H5) the Cassandra-to-MongoDB ratio rises from 1.7 (A) to 2.5,
+while Redis's lead over Cassandra falls from 12--18$\times$ on reads to 5$\times$. The largest single
 effect is that MongoDB's average update latency more than doubles (19 to 45~ms) when the
 majority grows from two members to three.
 
-The write results agree with the two studies that varied the write acknowledgment on MongoDB.
-Ferreira \emph{et al.} \cite{ferreira2024consistency} measured the same kind of loss when the
-write concern went from 1 to 3 (Section~\ref{sec:lit}); our 55\% loss on A when the
-acknowledging majority grows from two members to three is of the same order, and in both
-studies read-heavy workloads lost much less (19\% on C). They also qualify the ranking of
-Abu Kausar \emph{et al.} \cite{abukausar2022ycsb}, who found MongoDB the fastest of the three
-on standalone instances: on writes it is the acknowledgment setting, not the storage engine,
-that decides the order.
+The write results agree with Ferreira \emph{et al.} \cite{ferreira2024consistency}, who measured
+a similar throughput loss on MongoDB when the write concern went from 1 to 3 (58\% there, 55\%
+here on A) and found reads far less affected, as on our workload C ($-19\%$). They also qualify
+the ranking of Abu Kausar \emph{et al.} \cite{abukausar2022ycsb}, who found MongoDB the fastest
+of the three on standalone instances: on writes, the acknowledgment setting, not the storage
+engine, decides the order.
 
 \subsection{Limitations and Challenges}
 The main threat to validity is that all nodes and the load generator share one host: adding a
 node adds containers that compete for the same CPUs, so the 5-node results measure the overhead
-of replication under contention, not scalability on separate machines. The data set of
-100\,000 records (about 100~MB) fits in the cache of every system, so the results say nothing
-about disk-bound reads, and a run lasts from a few seconds
-(Redis) to about a minute (MongoDB, Cassandra), too short to expose slow effects such as
-compaction. No engine tuning was attempted. On the engineering side, a first
+of replication under contention, not scalability on separate machines. The 100~MB data set is
+cache-resident for all three systems, so the results say nothing about disk-bound reads, and a
+run lasts from a few seconds (Redis) to about a minute (MongoDB, Cassandra), too short to
+expose slow effects such as compaction. Redis ran without persistence, which keeps its write
+cost at the in-memory minimum; durable writes would narrow its lead. No engine
+tuning was attempted. On the engineering side, a first
 series of runs on a macOS host with a virtualized Docker engine was abandoned when the VM's
 thin-provisioned disk filled up, and all results were re-recorded on the native Linux machine.
 

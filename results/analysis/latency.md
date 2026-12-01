@@ -11,9 +11,9 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | MongoDB (3n) | D | INSERT | 33,332 ± 521 | 73,695 ± 410 | 79,711 ± 808 |
 | MongoDB (3n) | E | INSERT | 45,101 ± 1,024 | 87,999 ± 904 | 98,181 ± 2,773 |
 | MongoDB (3n) | E | SCAN | 3,114 ± 171 | 3,500 ± 762 | 67,084 ± 1,493 |
-| MongoDB (3n) | workload_custom | READ | 1,856 ± 562 | 4,287 ± 2,333 | 36,035 ± 19,577 |
-| MongoDB (3n) | workload_custom | INSERT | 18,083 ± 3,430 | 75,175 ± 39,772 | 186,793 ± 73,669 |
-| MongoDB (3n) | workload_custom | SCAN | 2,551 ± 825 | 6,400 ± 4,161 | 44,401 ± 24,434 |
+| MongoDB (3n) | Custom (IoT) | READ | 1,856 ± 562 | 4,287 ± 2,333 | 36,035 ± 19,577 |
+| MongoDB (3n) | Custom (IoT) | INSERT | 18,083 ± 3,430 | 75,175 ± 39,772 | 186,793 ± 73,669 |
+| MongoDB (3n) | Custom (IoT) | SCAN | 2,551 ± 825 | 6,400 ± 4,161 | 44,401 ± 24,434 |
 | MongoDB (5n) | A | READ | 2,788 ± 438 | 6,471 ± 1,277 | 79,492 ± 18,289 |
 | MongoDB (5n) | A | UPDATE | 44,948 ± 5,660 | 251,596 ± 51,286 | 465,221 ± 92,418 |
 | MongoDB (5n) | B | READ | 4,372 ± 2,963 | 29,002 ± 31,379 | 88,274 ± 37,657 |
@@ -23,9 +23,9 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | MongoDB (5n) | D | INSERT | 53,279 ± 14,173 | 144,370 ± 96,299 | 212,537 ± 145,519 |
 | MongoDB (5n) | E | INSERT | 71,016 ± 10,200 | 204,005 ± 83,303 | 296,421 ± 116,406 |
 | MongoDB (5n) | E | SCAN | 9,342 ± 4,208 | 54,040 ± 35,137 | 137,865 ± 49,133 |
-| MongoDB (5n) | workload_custom | READ | 2,158 ± 502 | 8,449 ± 3,710 | 29,162 ± 10,538 |
-| MongoDB (5n) | workload_custom | INSERT | 36,563 ± 9,329 | 209,113 ± 87,912 | 321,253 ± 109,544 |
-| MongoDB (5n) | workload_custom | SCAN | 3,386 ± 856 | 13,482 ± 5,909 | 49,059 ± 20,762 |
+| MongoDB (5n) | Custom (IoT) | READ | 2,158 ± 502 | 8,449 ± 3,710 | 29,162 ± 10,538 |
+| MongoDB (5n) | Custom (IoT) | INSERT | 36,563 ± 9,329 | 209,113 ± 87,912 | 321,253 ± 109,544 |
+| MongoDB (5n) | Custom (IoT) | SCAN | 3,386 ± 856 | 13,482 ± 5,909 | 49,059 ± 20,762 |
 | Redis (3n) | A | READ | 452 ± 29 | 665 ± 64 | 926 ± 108 |
 | Redis (3n) | A | UPDATE | 446 ± 29 | 658 ± 69 | 919 ± 118 |
 | Redis (3n) | B | READ | 422 ± 17 | 590 ± 31 | 823 ± 75 |
@@ -35,9 +35,9 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | Redis (3n) | D | INSERT | 1,030 ± 118 | 1,511 ± 237 | 2,323 ± 547 |
 | Redis (3n) | E | INSERT | 873 ± 12 | 1,183 ± 30 | 1,445 ± 46 |
 | Redis (3n) | E | SCAN | 19,388 ± 296 | 37,100 ± 568 | 43,362 ± 920 |
-| Redis (3n) | workload_custom | READ | 637 ± 84 | 1,576 ± 946 | 4,087 ± 1,495 |
-| Redis (3n) | workload_custom | INSERT | 1,271 ± 163 | 3,166 ± 1,982 | 8,070 ± 2,951 |
-| Redis (3n) | workload_custom | SCAN | 7,203 ± 832 | 13,121 ± 1,611 | 48,985 ± 22,958 |
+| Redis (3n) | Custom (IoT) | READ | 637 ± 84 | 1,576 ± 946 | 4,087 ± 1,495 |
+| Redis (3n) | Custom (IoT) | INSERT | 1,271 ± 163 | 3,166 ± 1,982 | 8,070 ± 2,951 |
+| Redis (3n) | Custom (IoT) | SCAN | 7,203 ± 832 | 13,121 ± 1,611 | 48,985 ± 22,958 |
 | Redis (5n) | A | READ | 758 ± 189 | 2,606 ± 1,619 | 4,594 ± 2,727 |
 | Redis (5n) | A | UPDATE | 745 ± 185 | 2,562 ± 1,586 | 4,529 ± 2,697 |
 | Redis (5n) | B | READ | 670 ± 188 | 2,550 ± 1,450 | 4,198 ± 2,600 |
@@ -47,9 +47,9 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | Redis (5n) | D | INSERT | 1,223 ± 239 | 3,082 ± 2,383 | 7,174 ± 4,080 |
 | Redis (5n) | E | INSERT | 1,151 ± 136 | 1,486 ± 156 | 9,519 ± 4,663 |
 | Redis (5n) | E | SCAN | 23,318 ± 2,388 | 39,621 ± 1,375 | 164,665 ± 81,846 |
-| Redis (5n) | workload_custom | READ | 836 ± 76 | 1,302 ± 122 | 7,369 ± 2,196 |
-| Redis (5n) | workload_custom | INSERT | 1,677 ± 156 | 2,466 ± 246 | 14,625 ± 4,421 |
-| Redis (5n) | workload_custom | SCAN | 9,429 ± 894 | 15,060 ± 705 | 93,647 ± 31,097 |
+| Redis (5n) | Custom (IoT) | READ | 836 ± 76 | 1,302 ± 122 | 7,369 ± 2,196 |
+| Redis (5n) | Custom (IoT) | INSERT | 1,677 ± 156 | 2,466 ± 246 | 14,625 ± 4,421 |
+| Redis (5n) | Custom (IoT) | SCAN | 9,429 ± 894 | 15,060 ± 705 | 93,647 ± 31,097 |
 | Cassandra (3n) | A | READ | 7,263 ± 604 | 50,450 ± 5,228 | 81,292 ± 5,135 |
 | Cassandra (3n) | A | UPDATE | 4,284 ± 401 | 24,165 ± 5,018 | 61,141 ± 5,324 |
 | Cassandra (3n) | B | READ | 7,374 ± 1,637 | 55,327 ± 11,250 | 92,991 ± 21,296 |
@@ -59,9 +59,9 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | Cassandra (3n) | D | INSERT | 3,843 ± 304 | 16,434 ± 2,737 | 53,829 ± 5,634 |
 | Cassandra (3n) | E | INSERT | 11,300 ± 1,074 | 68,149 ± 2,940 | 108,159 ± 20,936 |
 | Cassandra (3n) | E | SCAN | 28,386 ± 3,280 | 91,500 ± 7,941 | 255,410 ± 68,029 |
-| Cassandra (3n) | workload_custom | READ | 9,280 ± 1,151 | 49,778 ± 5,917 | 88,921 ± 6,346 |
-| Cassandra (3n) | workload_custom | INSERT | 5,620 ± 600 | 32,612 ± 4,758 | 67,429 ± 5,167 |
-| Cassandra (3n) | workload_custom | SCAN | 13,659 ± 1,648 | 59,737 ± 6,720 | 114,252 ± 13,109 |
+| Cassandra (3n) | Custom (IoT) | READ | 9,280 ± 1,151 | 49,778 ± 5,917 | 88,921 ± 6,346 |
+| Cassandra (3n) | Custom (IoT) | INSERT | 5,620 ± 600 | 32,612 ± 4,758 | 67,429 ± 5,167 |
+| Cassandra (3n) | Custom (IoT) | SCAN | 13,659 ± 1,648 | 59,737 ± 6,720 | 114,252 ± 13,109 |
 | Cassandra (5n) | A | READ | 8,838 ± 926 | 49,730 ± 5,120 | 82,713 ± 5,200 |
 | Cassandra (5n) | A | UPDATE | 4,444 ± 383 | 19,315 ± 4,494 | 56,069 ± 4,215 |
 | Cassandra (5n) | B | READ | 8,375 ± 536 | 46,601 ± 4,359 | 81,695 ± 4,889 |
@@ -71,6 +71,6 @@ Latency per operation type (µs), mean ± 95% CI half-width
 | Cassandra (5n) | D | INSERT | 3,606 ± 199 | 11,035 ± 2,501 | 45,359 ± 5,061 |
 | Cassandra (5n) | E | INSERT | 10,950 ± 614 | 53,916 ± 2,941 | 90,098 ± 8,787 |
 | Cassandra (5n) | E | SCAN | 33,452 ± 1,303 | 91,250 ± 2,428 | 247,282 ± 15,183 |
-| Cassandra (5n) | workload_custom | READ | 15,377 ± 2,104 | 62,985 ± 4,456 | 96,959 ± 16,816 |
-| Cassandra (5n) | workload_custom | INSERT | 6,933 ± 609 | 36,545 ± 4,146 | 64,873 ± 5,952 |
-| Cassandra (5n) | workload_custom | SCAN | 20,162 ± 3,130 | 70,930 ± 6,670 | 108,825 ± 20,581 |
+| Cassandra (5n) | Custom (IoT) | READ | 15,377 ± 2,104 | 62,985 ± 4,456 | 96,959 ± 16,816 |
+| Cassandra (5n) | Custom (IoT) | INSERT | 6,933 ± 609 | 36,545 ± 4,146 | 64,873 ± 5,952 |
+| Cassandra (5n) | Custom (IoT) | SCAN | 20,162 ± 3,130 | 70,930 ± 6,670 | 108,825 ± 20,581 |
