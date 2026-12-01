@@ -36,14 +36,25 @@ team must rewrite it in its own words and be able to defend every sentence:
   (Table I), Literature Review, Hypotheses H1–H5, Discussion, Conclusion. Every number in the
   Discussion was computed from `results/analysis/throughput.md` / `latency.md`; the Literature
   Review only describes well-known papers — verify each one and read them before keeping.
-- Red `[...]` = facts only the team can supply: machine specs, e-mails, submission date, and
-  the MongoDB / Redis academic papers (still missing).
+- Red `[...]` = facts only the team can supply: machine specs, e-mails, submission date.
+
+Review pass against the official rubric (2026-11-30, evening; no TA grading was available):
+Abstract made precise ("best of the other two", 116 words); typo `1 6384` → `16 384` hash slots;
+the Literature Review now says Abu Kausar ran standalone instances on one PC and the Pang
+sentence is softened ("causes query latency spikes"); the Discussion no longer claims MongoDB
+reads hit disk (the ~100 MB data set fits in WiredTiger's cache), the Limitations say the same,
+the Redis scan ratio is corrected to 36–50×, and "Hypotheses Revisited" gained a paragraph that
+links the MongoDB write results back to Ferreira 2024 (−58% throughput, +175% response time,
+reads ≈ +9%) and Abu Kausar 2022 — both checked against the full texts. To pay for it, the
+Chodorow/docs sentence and the Davoudian/Kleppmann sentence were removed from the Literature
+Review (all four are still cited in Context/Introduction/Table I).
 
 ## Layout (verified 2026-11-30)
 
 Main paper: **5 pages of body + references on page 6** (limit: 5 pages excluding bibliography).
 Full-width floats on page 5: Fig. 1 (throughput), Table IV (throughput ± CI), Fig. 2 (average
-latency), both figures at `0.75\textwidth`. To stay within the limit: the scaling table is
+latency), both figures at `0.70\textwidth`; the body ends on page 5 with about one line of
+slack in each column. To stay within the limit: the scaling table is
 generated (`tables/scaling.tex`) but **not included** — its numbers are in the Discussion text;
 the p99 latency figure and the per-rep raw values are in the Appendix. If you shorten the text,
 you can re-add `\input{tables/scaling.tex}` in Results and/or `\input{tables/latency.tex}`.
@@ -57,7 +68,9 @@ figure. Both documents compile with 0 undefined references and 0 overfull boxes.
 - [ ] Team name + author block: department, e-mails, submission date.
 - [ ] Test machine specs (CPU, RAM, OS, Docker version) in Experimental Setup — owner of the
       machine fills them; also in the repo README.
-- [ ] `references.bib`: verify every entry (title, venue, year, DOI); add ≥ 1 academic paper per
-      database that you actually read (MongoDB and Redis are still missing; Cassandra has
-      Lakshman & Malik). Keep only sources you cite in the text.
+- [ ] `references.bib`: 19 entries, all cited; each database has ≥ 1 academic paper (MongoDB:
+      Abu Kausar 2022, Ferreira 2024; Redis: Rabl 2012, Pang 2023; Cassandra: Lakshman & Malik,
+      DeCandia 2007). Still read each one and re-check title/venue/year/DOI before submitting.
+- [ ] If the TA grading asks for something not covered above, map it to the rubric items and
+      edit the matching section; keep the body within 5 pages (see Layout).
 - [ ] Compile both PDFs, check the IEEE format, upload to Moodle (paper due Dec 5, 23:59).

@@ -2,8 +2,10 @@
 % Every entry below is a real, well-known source, but VERIFY each one (title,
 % venue, year, DOI) before submission and keep only sources you actually read.
 % Required by the assignment: at least one ACADEMIC PAPER per database —
-% Cassandra is covered (lakshman2010cassandra); add one each for MongoDB and
-% Redis (books and official docs are supplementary, not a substitute).
+% MongoDB (abukausar2022ycsb, ferreira2024consistency), Redis (rabl2012solving,
+% pang2023asyncfork) and Cassandra (lakshman2010cassandra, decandia2007dynamo) are
+% covered; books and official docs are supplementary, not a substitute.
+% The four entries added on 2026-11-30 were checked against the publisher pages.
 
 @inproceedings{cooper2010ycsb,
   author    = {Cooper, Brian F. and Silberstein, Adam and Tammer, Erwin and Fonseca, Rodrigo and Ghodsi, Ali and Hsieh, Michael and Yajnik, Arun},
@@ -130,5 +132,45 @@
   note         = {Accessed Nov. 2026}
 }
 
-% TODO (team): add >= 1 academic paper on MongoDB that you have read.
-% TODO (team): add >= 1 academic paper on Redis that you have read.
+@article{abukausar2022ycsb,
+  author  = {Abu Kausar, Mohammad and Nasar, Mohammad and Soosaimanickam, Arockiasamy},
+  title   = {A Study of Performance and Comparison of {NoSQL} Databases: {MongoDB}, {Cassandra}, and {Redis} Using {YCSB}},
+  journal = {Indian Journal of Science and Technology},
+  volume  = {15},
+  number  = {31},
+  pages   = {1532--1540},
+  year    = {2022},
+  note    = {doi: 10.17485/IJST/v15i31.1352}
+}
+
+@article{ferreira2024consistency,
+  author  = {Ferreira, Saulo and Mendon{\c{c}}a, J{\'u}lio and Nogueira, Bruno and Tiengo, Willy and Andrade, Ermeson},
+  title   = {Impacts of Data Consistency Levels in Cloud-Based {NoSQL} for Data-Intensive Applications},
+  journal = {Journal of Cloud Computing},
+  volume  = {13},
+  pages   = {158},
+  year    = {2024},
+  note    = {doi: 10.1186/s13677-024-00716-7}
+}
+
+@article{rabl2012solving,
+  author  = {Rabl, Tilmann and Sadoghi, Mohammad and Jacobsen, Hans-Arno and G{\'o}mez-Villamor, Sergio and Munt{\'e}s-Mulero, Victor and Mankovskii, Serge},
+  title   = {Solving Big Data Challenges for Enterprise Application Performance Management},
+  journal = {Proceedings of the VLDB Endowment},
+  volume  = {5},
+  number  = {12},
+  pages   = {1724--1735},
+  year    = {2012},
+  note    = {doi: 10.14778/2367502.2367512}
+}
+
+@article{pang2023asyncfork,
+  author  = {Pang, Pu and Deng, Gang and Bai, Kaihao and Chen, Quan and Sun, Shixuan and Liu, Bo and Xu, Yu and Yao, Hongbo and Wang, Zhengheng and Wang, Xiyu and Liu, Zheng and Song, Zhuo and Yang, Yong and Ma, Tao and Guo, Minyi},
+  title   = {Async-Fork: Mitigating Query Latency Spikes Incurred by the Fork-Based Snapshot Mechanism From the {OS} Level},
+  journal = {Proceedings of the VLDB Endowment},
+  volume  = {16},
+  number  = {5},
+  pages   = {1033--1045},
+  year    = {2023},
+  note    = {doi: 10.14778/3579075.3579079}
+}
