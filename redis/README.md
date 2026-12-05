@@ -1,23 +1,22 @@
 # Redis — 1 master + N replicas
 
-Status: scripts complete (`run_redis.sh`, `docker-compose-redis-3.yml`,
-`docker-compose-redis-5.yml`, `redis.conf`). Smoke-tested on macOS (M2, colima/vz) with
-tiny parameters — smoke results were discarded. **Recorded runs must happen on the shared
-test machine** (same box as the Mongo experiments), full defaults, via:
+Status: **complete** — workloads A–E + `workload_custom` on 3 and 5 nodes, 10 reps each
+(120/120), all recorded on the shared test machine on 2026-11-27/28. An earlier smoke test on
+macOS (M2, colima/vz) with tiny parameters was discarded. Replay runs via:
 
 ```bash
 ./run_redis.sh                       # full: 2 configs x A–E x 10 reps
 # smoke: RECORDCOUNT=1000 OPERATIONCOUNT=1000 REPS=1 WORKLOADS="workloada" NODE_CONFIGS="3" ./run_redis.sh
 ```
 
-Decisions pinned (document these in the paper): image `redis:7.4`; persistence disabled
+Pinned decisions: image `redis:7.4`; persistence disabled
 (`--save "" --appendonly no`) to keep BGSAVE fork noise out of the measurements; per-container
 resource limits 2 CPUs / 2 GB RAM (team decision, same for all 3 databases); resumable —
 finished (workload, rep) pairs are skipped on restart.
 
 ## Setup
 
-- Image: `redis:7.4` (pin exact tag; record it for the paper), one container per node on `tp2-net`.
+- Image: `redis:7.4`, one container per node on `tp2-net`.
 - Resource limits per container (team decision, applied to all databases):
   `deploy.resources.limits: cpus "2", memory 2g`.
 - Topology: asynchronous replication — redis1 = master; redis2..N = replicas. No init step
@@ -30,8 +29,8 @@ command: redis-server --protected-mode no
 command: redis-server --protected-mode no --replicaof redis1 6379
 ```
 
-- Open decision (pick one, use for both configs, document in paper): keep default RDB auto-save
-  or disable with `--save ""` (default save rules can trigger BGSAVE mid-benchmark → fork noise).
+- Persistence disabled in the recorded runs: `--save "" --appendonly no` (default save rules
+  can trigger BGSAVE mid-benchmark → fork noise). Listed as a limitation in the paper.
 
 ## Bring-up & health gate
 

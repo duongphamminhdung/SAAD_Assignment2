@@ -34,7 +34,23 @@ scratch/
 # ignored (*.log is not listed) — they are required evidence for the
 # TP2 Appendix (one complete successful run per database).
 
-# --- Local agent/working notes (task context, status) — never committed ---
+# --- Local working notes (task context, status) — never committed ---
 context/
 .claude/
 CLAUDE-activeContext.md
+
+# --- LaTeX build artifacts (paper/ only; results/raw/*.log must stay tracked) ---
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/appendix/*.aux
+paper/appendix/*.bbl
+paper/appendix/*.blg
+paper/appendix/*.fdb_latexmk
+paper/appendix/*.fls
+paper/appendix/*.log
+paper/appendix/*.out

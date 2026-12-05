@@ -13,7 +13,7 @@ each deployed as a replicated cluster of 3 containers and 5 containers.
 | Config archive (these folders) | with paper | `TP2_[TeamName]_Configs` |
 
 Presentations: Nov 24 and Dec 1, 10 min + 2 min Q&A, at least 2 presenters, each team asks 2 questions.
-Team name: **TBD**.
+Team name: **Team Avatar**.
 
 ## Repository layout
 
@@ -44,14 +44,16 @@ Any parameter change must be applied to **all** databases and both configuration
 
 ## Test machine (source of all results)
 
-All 360 recorded reps were run on ONE Linux machine (user `tranvo1233`, native Docker, no VM layer)
-on 2026-11-27/28, sequentially: Redis → Mongo → Cassandra, one cluster at a time.
-⚠️ TODO (owner of that machine): fill in the exact specs below — CPU / RAM / Docker version / OS.
-The earlier results from the Mac (2026-11-18, colima) were **fully re-run** and are superseded.
+All 360 recorded reps were run on ONE machine on 2026-11-27/28, sequentially:
+Redis → Mongo → Cassandra, one cluster at a time. The machine is a Windows 11 Home laptop
+with an Intel Core Ultra 7 155H (16 cores / 22 threads), 32 GB RAM, and Ubuntu on WSL2
+(15 GB) running Docker Desktop 4.36.0 / Engine 27.3.1 — same setup as stated in the paper's
+Experimental Setup. The earlier results from the Mac (2026-11-18, colima) were **fully re-run**
+and are superseded.
 
 ## Status board
 
-- [ ] Choose team name
+- [x] Choose team name — **Team Avatar**
 - [x] Define custom workload scenario — **IoT telemetry** chosen from the 3 candidates (`workloads/README.md`)
 - [x] Redis: recorded runs A–E + custom on 3 & 5 nodes (10 reps each)
 - [x] Mongo: recorded runs A–E + custom on 3 & 5 nodes (10 reps each)
@@ -59,5 +61,5 @@ The earlier results from the Mac (2026-11-18, colima) were **fully re-run** and 
       1 failed INSERT each out of ~93k ops (QUORUM write timeout), tolerated via `MAX_FAILED_OPS`
       and reported in `results/analysis/checks.txt`; see `fix.sh`
 - [x] Stats (mean, 95% CI) + tables + plots: `results/analysis/` (regenerated and verified 2026-11-30)
-- [ ] IEEE paper (LaTeX template on Moodle)
-- [ ] Slides (results must be complete before Nov 30)
+- [x] IEEE paper — `paper/TP2_TeamAvatar.tex` (5-page body + references on p. 6)
+- [x] Slides — presented Dec 1

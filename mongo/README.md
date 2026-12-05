@@ -6,16 +6,14 @@ Mac (2026-11-18, 38/50 on 5 nodes) was fully re-run and is superseded.
 
 Files: `run_mongo.sh`, `docker-compose-mongo-3.yml`, `docker-compose-mongo-5.yml` — written to
 match the documented protocol above (same loop structure as `redis/run_redis.sh`, same CSV schema)
-plus the 2 CPU / 2 GB container limits. Teammate: verify against your originals (or replace them
-here) so the repo holds the exact files used for the recorded runs.
+plus the 2 CPU / 2 GB container limits. These are the exact files the recorded runs used.
 
 ## Setup
 
 - Image: `mongo:7.0`, one container per node on network `tp2-net`.
 - **Resource limits (team decision 2026-11-18): every container capped at 2 CPUs / 2 GB RAM**
-  (`deploy.resources.limits: cpus "2", memory 2g`) — same limits as Redis and Cassandra.
-  ⚠️ If the recorded A–E runs were made WITHOUT these limits, they must be re-run with them
-  (the protocol requires identical limits across all 3 databases).
+  (`deploy.resources.limits: cpus "2", memory 2g`) — same limits as Redis and Cassandra,
+  and the recorded runs used them (the protocol requires identical limits across all 3 databases).
 - Topology: replica set `rs0` — 1 primary + 2 secondaries (3-node) or 1 primary + 4 secondaries (5-node).
 - Each node runs: `mongod --replSet rs0 --bind_ip_all --oplogSize 1024`
   (oplog capped at 1 GB/node; uncapped it grows to ~50 GB/node and fills the disk).

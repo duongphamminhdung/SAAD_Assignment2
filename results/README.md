@@ -7,8 +7,8 @@ What lands here (per database):
   successful run per database. Do NOT gitignore `*.log`.
 - `commands.txt` — the exact YCSB command lines executed (goes into the Appendix almost verbatim).
 
-Current state: MongoDB results (CSV + raw logs + commands.txt) exist on the teammate's machine —
-push them here when transferred. Redis and Cassandra results will be produced by their runs.
+Current state: complete — all three databases (CSV + raw logs + commands.txt) are in this
+folder, and `results/analysis/` holds the regenerated stats output.
 
 Large-file note: 10 reps × 6 workloads × 2 configs × 3 DBs of raw logs is a lot of text; commit
 as-is for now (this repo is private to the team) — if it ever gets heavy we can trim to the reps

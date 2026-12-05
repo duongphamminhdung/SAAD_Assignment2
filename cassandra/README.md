@@ -1,21 +1,16 @@
 # Apache Cassandra — masterless ring
 
-Status: scripts complete (`run_cassandra.sh`, `docker-compose-cassandra-3.yml`,
-`docker-compose-cassandra-5.yml`). Smoke-tested on a Linux dev box (Docker Engine 26.1,
-Compose v2.30.3): 3-node A/E and 5-node A/D at 1000 records, plus one full-size rep (100k)
-of A and E on 3 nodes — all ops `Return=OK`, RF verified, no OOM. Smoke results discarded.
-**Recorded runs must happen on the shared test machine.**
+Status: **complete** — workloads A–E + `workload_custom` on 3 and 5 nodes, 10 reps each
+(120/120), all recorded on the shared test machine on 2026-11-27/28. Scripts were
+smoke-tested earlier on a Linux dev box (Docker Engine 26.1, Compose v2.30.3); smoke
+results were discarded.
 
 ```bash
 ./run_cassandra.sh                    # full: 2 configs x A–E x 10 reps
 # smoke: RECORDCOUNT=1000 OPERATIONCOUNT=1000 REPS=1 WORKLOADS="workloada" NODE_CONFIGS="3" ./run_cassandra.sh
 ```
 
-Measured on the dev box (estimate, re-measure on the test machine): ring bring-up ~4 min
-(3 nodes) / ~5–6 min (5 nodes); per full-size rep ~1 min for A–D, ~3 min for E (scans)
-→ roughly 3 h for all 100 Cassandra A–E runs.
-
-## Decisions pinned (document these in the paper)
+## Pinned decisions
 
 | | Value | Why |
 |---|---|---|

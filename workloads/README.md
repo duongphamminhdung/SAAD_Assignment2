@@ -1,19 +1,20 @@
-# Custom workload — proposal (team decision needed)
+# Custom workload — IoT telemetry (candidate 2, chosen)
 
 The assignment requires one custom workload derived from a **concrete, quantified usage scenario**
-(users, operation frequency, …) that **differs from A–E** and is justified. Below are three
-candidates, each already written as a YCSB workload file in this folder and smoke-tested
-(1,000 records/ops, 3 nodes) on **all three databases**: every operation returned `OK`.
+(users, operation frequency, …) that **differs from A–E** and is justified. Three candidates were
+written as YCSB workload files and smoke-tested (1,000 records/ops, 3 nodes) on **all three
+databases**: every operation returned `OK`.
 
-**→ The team picks one** (see *Decision* at the bottom). The chosen file gets renamed
-`workload_custom` (and the other two deleted) before the recorded runs.
+**The team chose candidate 2 (IoT telemetry).** It was renamed to `workload_custom` for the
+recorded runs (`custom_iot` keeps the identical original content). The other two candidates are
+kept in this folder for the record; their scenarios are summarized below.
 
 All candidates keep the shared protocol unchanged: `recordcount=100000`,
 `operationcount=100000`, `threads=16`, default 10 fields × 100 B, passed on the command line.
 
 ## Summary
 
-| | 1. E-commerce cart | 2. IoT telemetry | 3. Social viral event |
+| | 1. E-commerce cart | **2. IoT telemetry (chosen)** | 3. Social viral event |
 |---|---|---|---|
 | File | `custom_ecommerce` | `custom_iot` | `custom_social` |
 | Mix | 70% read · 25% read-modify-write · 5% insert | **93% insert** · 6% read · 1% short scan | 65% read · 30% update · 5% insert |
@@ -51,7 +52,7 @@ Mix: 3/4.2 = 71% read, 1/4.2 = 24% RMW, 0.2/4.2 = 5% insert → **70 / 25 / 5**.
 **Risk.** Reviewers may see it as "workload F with inserts"; YCSB's RMW is not atomic in any
 binding (read and write are two separate requests). Mention this in the paper.
 
-## 2. IoT sensor telemetry with live dashboards — `custom_iot` ⭐ recommended
+## 2. IoT sensor telemetry with live dashboards — `custom_iot` → `workload_custom`
 
 **Scenario.** A building / factory monitoring platform. Each sensor reading is one record.
 
@@ -113,28 +114,30 @@ so none measures **write contention on a few keys**.
 
 ---
 
-## Recommendation
+## Why candidate 2 was chosen
 
-**Candidate 2 (IoT telemetry)**:
 1. It is the most different from A–E (only write-dominated workload), which the assignment
    explicitly asks for.
 2. The scenario is easy to quantify and defend (sensor count × reporting interval).
 3. It shows the clearest architectural contrast (LSM writes vs majority-acknowledged writes vs
    in-memory), which gives the paper a strong discussion section.
 
-Candidate 3 is a good alternative if the team prefers a contention story; candidate 1 is the
-weakest because of its similarity to YCSB workload F.
+Candidate 3 was the runner-up (a contention story); candidate 1 was dropped because of its
+similarity to YCSB workload F.
 
-## How each run script uses it
+## How the run scripts use it
 
-- `cassandra/run_cassandra.sh`: already supported — `WORKLOADS="... workload_custom"` mounts
-  `workloads/` into the YCSB container (`-P /tp2-workloads/workload_custom`).
-- `redis/run_redis.sh` and `run_mongo.sh` (not in the repo yet): need the same 3-line change —
-  mount `../workloads` read-only and use `-P /tp2-workloads/<name>` when the file exists:
-  ```bash
-  -v "$REPO/workloads":/tp2-workloads:ro   …   bin/ycsb.sh run <binding> -P /tp2-workloads/workload_custom
-  ```
-- Smoke-test commands used for this proposal (1,000 records/ops, 3 nodes), e.g. MongoDB:
+All three scripts (`mongo/run_mongo.sh`, `redis/run_redis.sh`, `cassandra/run_cassandra.sh`)
+mount `workloads/` read-only into the YCSB container and accept any workload file name in
+`WORKLOADS`. The default list is the core set A–E; the recorded custom runs passed:
+
+```bash
+WORKLOADS="workloada workloadb workloadc workloadd workloade workload_custom" ./run_mongo.sh
+```
+
+with the YCSB phase reading `-P /tp2-workloads/workload_custom`. The exact commands of every
+recorded rep are in `results/commands.txt`. Smoke-test command used while comparing candidates
+(1,000 records/ops, 3 nodes), e.g. MongoDB:
   ```bash
   docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb \
     eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/custom_iot \
@@ -145,8 +148,5 @@ weakest because of its similarity to YCSB workload F.
 ## Decision
 
 - [ ] 1. E-commerce cart
-- [ ] 2. IoT telemetry (recommended)
+- [x] 2. IoT telemetry — chosen, renamed to `workload_custom`, used in all recorded runs
 - [ ] 3. Social viral event
-
-Decided by: ____ on ____. Then: rename the chosen file to `workload_custom`, delete the other two,
-and add `workload_custom` to the `WORKLOADS` list of every run script.
