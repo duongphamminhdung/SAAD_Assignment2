@@ -29,10 +29,10 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P workloads/workloade -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # redis 3 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # redis 3 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run redis -P /tp2-workloads/workload_custom -p "redis.host=redis1" -p "redis.port=6379" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 3 nodes workloada rep1
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
@@ -65,10 +65,10 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 3 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 3 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 5 nodes workloada rep1
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P workloads/workloada -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
@@ -101,10 +101,10 @@ docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temuri
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P workloads/workloade -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 5 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # mongo 5 nodes workload_custom rep1
-docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
+docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -v ./workloads:/tp2-workloads:ro -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P /tp2-workloads/workload_custom -p "mongodb.url=mongodb://mongo1:27017,mongo2:27017,mongo3:27017,mongo4:27017,mongo5:27017/ycsb?replicaSet=rs0&w=majority" -p recordcount=100000 -p operationcount=100000 -threads 16
 
 # cassandra 3 nodes workloada rep1 load
 docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load cassandra-cql -P workloads/workloada -p hosts=cass1,cass2,cass3 -p cassandra.readconsistencylevel=QUORUM -p cassandra.writeconsistencylevel=QUORUM -p recordcount=100000 -p operationcount=100000 -threads 16

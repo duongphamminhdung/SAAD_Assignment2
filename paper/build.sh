@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 A=results/analysis
 P=paper
-mkdir -p "$P/tables" "$P/appendix"
+mkdir -p "$P/tables" "$P/figures" "$P/appendix/inputs"
 
 # 1. Wide tables: analyze.py emits \begin{table}; the IEEE two-column layout
 #    needs the full text width, so the paper uses table* copies (source of
@@ -36,11 +36,21 @@ out += [r'\hline\end{tabular}\end{table*}']
 pathlib.Path('paper/tables/scaling.tex').write_text('\n'.join(out) + '\n')
 PY
 
-# 3. Appendix: the 10 repetitions of a (db, nodes, workload, phase) run the SAME
+# 3. Self-contained figures and appendix inputs (for Overleaf / standalone TeX builds).
+cp "$A/fig_throughput.pdf" "$A/fig_latency_avg.pdf" "$P/figures/"
+cp "$A/fig_latency_p99.pdf" "$A/raw_values.tex" "$P/appendix/inputs/"
+cp results/raw/mongo_3n_workloada_rep1_run.log \
+   results/raw/redis_3n_workloada_rep1_run.log \
+   results/raw/cassandra_3n_workloada_rep1_run.log \
+   "$P/appendix/inputs/"
+
+# 4. Appendix: the 10 repetitions of a (db, nodes, workload, phase) run the SAME
 #    command line, so keep one copy of each, with its header, in execution order.
 awk '/^# / {hdr=$0; next} NF && !seen[$0]++ {print hdr; print $0; print ""}' \
   results/commands.txt > "$P/appendix/commands_dedup.txt"
 
 echo "tables:    $(ls "$P/tables" | tr '\n' ' ')"
+echo "figures:   $(ls "$P/figures" | tr '\n' ' ')"
+echo "appendix:  $(ls "$P/appendix/inputs" | tr '\n' ' ')"
 echo "commands:  $(grep -c '^docker' "$P/appendix/commands_dedup.txt") distinct command lines \
 (of $(grep -c '^docker' results/commands.txt) in results/commands.txt)"

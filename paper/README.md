@@ -1,4 +1,17 @@
-# TP2 paper — Team November
+# TP2 paper — Team Avatar
+
+The final report is [TP2_TeamAvatar.pdf](TP2_TeamAvatar.pdf). The other submission files are
+[TP2_TeamAvatar_Appendix.pdf](appendix/TP2_TeamAvatar_Appendix.pdf) and
+[TP2_TeamAvatar_Configs.zip](../TP2_TeamAvatar_Configs.zip).
+
+Build the final PDFs from this directory:
+
+```bash
+latexmk -pdf TP2_TeamAvatar.tex
+(cd appendix && latexmk -pdf TP2_TeamAvatar_Appendix.tex)
+```
+
+## Team November draft notes
 
 LaTeX sources for the three submission files (assignment: `LOG8430E_F25_TP2_announcement.pdf`).
 

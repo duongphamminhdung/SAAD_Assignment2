@@ -153,8 +153,10 @@ for NODES in $NODE_CONFIGS; do
 
       {
         echo "# mongo ${NODES} nodes ${WL} rep${REP}"
-        echo "docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P ${WLFILE} -p \"mongodb.url=${URL}\" -p recordcount=$RECORDCOUNT -p operationcount=$OPERATIONCOUNT -threads $THREADS"
-        echo "docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P ${WLFILE} -p \"mongodb.url=${URL}\" -p recordcount=$RECORDCOUNT -p operationcount=$OPERATIONCOUNT -threads $THREADS"
+        EXTRA_VOL=""
+        [ "${#MOUNT_CUSTOM[@]}" -gt 0 ] && EXTRA_VOL=" -v ./workloads:/tp2-workloads:ro"
+        echo "docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb${EXTRA_VOL} -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh load mongodb -P ${WLFILE} -p \"mongodb.url=${URL}\" -p recordcount=$RECORDCOUNT -p operationcount=$OPERATIONCOUNT -threads $THREADS"
+        echo "docker run --rm --network tp2-net -v ~/ycsb-0.17.0:/ycsb${EXTRA_VOL} -w /ycsb eclipse-temurin:11-jre bin/ycsb.sh run mongodb -P ${WLFILE} -p \"mongodb.url=${URL}\" -p recordcount=$RECORDCOUNT -p operationcount=$OPERATIONCOUNT -threads $THREADS"
       } >> "$CMDS"
     done
   done

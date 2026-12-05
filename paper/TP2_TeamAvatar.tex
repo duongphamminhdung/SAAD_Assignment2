@@ -1,0 +1,218 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\title{Empirical Performance Evaluation of Replicated MongoDB, Redis, and Apache Cassandra Clusters Under YCSB Workloads}
+
+\author{\IEEEauthorblockN{Pham Minh Dung Duong, The An Nguyen, Thanh Nghiep Quan, and Tran Vo}
+\IEEEauthorblockA{\textit{Dept. of Computer Engineering and Software Engineering}, \textit{\'Ecole Polytechnique de Montr\'eal}, Montr\'eal, QC, Canada\\
+Team Avatar --- LOG8430E (Fall 2026)}}
+
+\maketitle
+
+\begin{abstract}
+We benchmark MongoDB 7.0, Redis 7.4, and Apache Cassandra 5.0.9 on 3- and 5-node Docker clusters sharing one host. We run Yahoo! Cloud Serving Benchmark (YCSB) workloads A--E and a telemetry workload with 93 percent inserts, using ten repetitions per configuration and 95 percent confidence intervals. Redis, with asynchronous replication and persistence disabled, delivers 4.8 to 13.6 times the throughput of the next fastest system on A--D and telemetry. MongoDB leads the scan-heavy workload E with 2,982 operations per second on three nodes. Cassandra outperforms MongoDB on A and telemetry. Mean throughput falls in all 18 three-to-five-node comparisons, with the largest decline on MongoDB A (55 percent).
+\end{abstract}
+
+\begin{IEEEkeywords}
+NoSQL, MongoDB, Redis, Apache Cassandra, YCSB, replication, benchmark, performance evaluation
+\end{IEEEkeywords}
+
+\section{Introduction}
+Data-intensive services replicate records to tolerate node failures and partition datasets to spread storage and requests across machines~\cite{cattell2010scalable,kleppmann2017designing}. Replication introduces a decision about when a server can acknowledge a write and which copies can answer a read. During a network partition, the Consistency, Availability, and Partition tolerance (CAP) theorem limits the consistency and availability a system can guarantee simultaneously~\cite{brewer2012cap}. In normal operation, acknowledgment rules and storage engines can affect latency. YCSB lets us examine those differences across workloads with different operation mixes~\cite{cooper2010ycsb}.
+
+We compare MongoDB (document-oriented), Redis (in-memory key-value), and Apache Cassandra (masterless wide-column). We use the Yahoo!~Cloud Serving Benchmark (YCSB) to measure throughput and latency on replicated 3- and 5-node container clusters with uniform per-node CPU and RAM limits. Our workload set covers A--E and a custom Internet of Things (IoT) telemetry workload with 93\% inserts. The configuration archive contains the deployment and benchmark scripts.
+
+\section{Context}
+\label{sec:context}
+
+\subsection{NoSQL Databases and Big Data Attributes}
+Big Data platforms often need sustained ingestion, horizontal growth, and recovery from node failures~\cite{bass2021software,cattell2010scalable}. The three stores address those needs through different data models, partitioning schemes, and replication guarantees~\cite{davoudian2018nosql,stonebraker2010sql}; Table~\ref{tab:compare} summarizes them. The benchmark exercises a small, fully replicated dataset on one host and measures throughput and latency.
+
+\subsection{MongoDB}
+MongoDB stores Binary JavaScript Object Notation (BSON) documents in collections with flexible fields, ad-hoc queries, and secondary B-tree indexes~\cite{chodorow2013mongodb,mongodbDocs}. Replica sets elect a primary that handles writes and appends an operations log (\texttt{oplog}) pulled by secondaries~\cite{mongodbDocs}. Write durability follows the \emph{write concern} (\texttt{w:1}, \texttt{w:majority}, \texttt{w:N}). Reads target the primary by default (\texttt{readPreference=primary}); their consistency depends on the \emph{read concern}. Default \texttt{local} reads return the primary's latest local state and risk rollback on failover, whereas \texttt{majority} reads see only majority-committed data~\cite{mongodbDocs}. WiredTiger maintains B-trees with document-level concurrency and a journal; optional sharding partitions collections across shards~\cite{mongodbDocs}.
+
+\subsection{Redis}
+Redis stores typed structures such as hashes, lists, and sorted sets in memory and exposes type-specific commands~\cite{carlson2013redis,redisDocs}. Replication is asynchronous. A primary can acknowledge a write before any replica confirms it. Redis Sentinel can automate failover and Redis Cluster partitions keys across 16\,384 hash slots. Optional persistence uses Redis Database (RDB) snapshots or an Append-Only File (AOF)~\cite{redisDocs}.
+
+\subsection{Apache Cassandra}
+Apache Cassandra is a masterless wide-column store that draws on Dynamo's distribution and Bigtable's storage model~\cite{lakshman2010cassandra,decandia2007dynamo}. It maps partition keys to a token ring and allows any node to coordinate requests. Consistency levels such as \texttt{ONE}, \texttt{QUORUM}, and \texttt{ALL} set the number of replica responses required. A quorum read and a quorum write for the same partition share at least one replica~\cite{cassandraDocs}. Cassandra records writes in the commit log and memtable, then flushes memtables to immutable Sorted String Tables (SSTables) that compaction merges. In the default periodic commit-log mode, replicas can acknowledge writes before the log is synced to disk~\cite{cassandraConfig509}.
+
+\subsection{High-Level Architectural Comparison}
+In our deployments, MongoDB and Redis route writes through one leader, while Cassandra allows any node to coordinate writes. Both MongoDB and Cassandra require majority acknowledgments, with different disk-sync guarantees. These differences define the deployments being compared.
+
+\begin{table}[t]
+\centering
+\caption{High-Level Architectural Comparison Based on Official Documentation \cite{mongodbDocs,redisDocs,cassandraDocs} and \cite{cattell2010scalable,kleppmann2017designing}.}
+\label{tab:compare}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.45cm}L{2.20cm}L{2.17cm}L{2.20cm}}
+\hline
+ & \textbf{MongoDB} & \textbf{Redis} & \textbf{Cassandra} \\
+\hline
+Data model & BSON documents in collections & Keys $\rightarrow$ typed structures (hashes, sorted sets\ldots) & Wide columns; partition key + clustering columns \\
+Query interface & Rich query language, secondary indexes & Type-specific commands; no ad-hoc queries & CQL (SQL-like), anchored on partition key \\
+Replication / failover & Replica set; automatic primary election & Primary $\rightarrow$ replicas; Sentinel failover & Masterless ring; gossip; no leader \\
+Write ack. & Write concern: 1, majority, or $N$ & Master reply; async. replica stream & Consistency level: ONE, QUORUM, ALL \\
+Read consistency & Primary by default; \texttt{local} may read data subject to rollback & Primary reads local state; replicas may lag & Tunable per query; read and write quorums overlap \\
+Partitioning / scaling & Range/hashed sharding (optional) & Redis Cluster, 16\,384 hash slots (optional) & Consistent hashing across all nodes \\
+Storage / persistence & WiredTiger B-trees, write-ahead journal & In-memory; optional RDB / AOF & Commit log (periodic sync), memtables, SSTables \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Literature Review}
+\label{sec:lit}
+
+\subsection{Benchmarking Methodology}
+Cooper et al.~\cite{cooper2010ycsb} use YCSB to compare throughput and latency across cloud stores as workload and offered load vary. We use workloads A--E and report both aggregate throughput and latency by operation. The 0.17.0 bindings implement those operations through each store's client API~\cite{ycsbSource017}.
+
+\subsection{MongoDB}
+Abu Kausar et al.~\cite{abukausar2022ycsb} benchmarked the same three databases on one PC with 100\,000 to one million operations. They report lower MongoDB latency on five of six workloads and discuss caching as a possible explanation. Ferreira et al.~\cite{ferreira2024consistency} changed the acknowledgment rule on a fixed three-node cloud cluster. Their single-region write experiments reported a 58\% throughput drop for MongoDB. This motivates examining reads and writes separately when we increase the replica count under \texttt{w=majority}.
+
+\subsection{Redis}
+Rabl et al.~\cite{rabl2012solving} found high Redis throughput on a YCSB-derived workload and identified the absence of replication as an advantage for their Redis configuration. Pang et al.~\cite{pang2023asyncfork} showed that the fork used to start Redis snapshots can stall query processing and raise tail latency. Our Redis deployment uses asynchronous replicas with RDB and AOF disabled, so its measurements describe a non-persistent configuration.
+
+\subsection{Apache Cassandra}
+Lakshman and Malik~\cite{lakshman2010cassandra} describe Cassandra's write path through a commit log and memtable. Its Dynamo-derived design gives the coordinator a choice of consistency levels~\cite{decandia2007dynamo,cassandraDocs}. These mechanisms motivate two comparisons under \texttt{QUORUM}. We compare Cassandra's writes with MongoDB's majority-acknowledged writes and examine Cassandra's read latency when a quorum grows from two to three replicas.
+
+\subsection{Positioning of This Study}
+We use the same client settings and per-container limits on one host to compare two replica counts. MongoDB retains \texttt{w=majority}, Cassandra retains \texttt{QUORUM}, and Redis retains asynchronous replication. The effective acknowledgment counts of the quorum-based deployments change with cluster size.
+
+\section{Performance Evaluation}
+\label{sec:eval}
+
+\subsection{Hypotheses}
+
+\textbf{H1 (Reads, B--D).} Throughput will follow the order Redis, MongoDB, then Cassandra. Redis and MongoDB serve reads on the primary, while Cassandra waits for a quorum of replica responses.
+
+\textbf{H2 (Writes, A and IoT).} Throughput will follow the order Redis, Cassandra, then MongoDB under the acknowledgment and persistence settings in Table~\ref{tab:deploy}.
+
+\textbf{H3 (Scans, E).} Throughput will follow the order MongoDB, Redis, then Cassandra. We also expect lower Redis throughput on E than on A--D, given that its YCSB scan uses a sorted-set lookup followed by a fetch per key~\cite{ycsbSource017}.
+
+\textbf{H4 (3 vs.\ 5 nodes).} Five replicas on the same host will lower mean throughput for each engine. We expect the largest average decrease for MongoDB and the smallest for Cassandra.
+
+\textbf{H5 (IoT vs.\ A).} In the insert-heavy workload, Cassandra's throughput lead over MongoDB will widen and Redis's lead over Cassandra will narrow. Redis inserts update both the record and the scan index~\cite{ycsbSource017}.
+
+\subsection{Experimental Setup}
+All 360 repetitions ran on one Windows~11 Home laptop with an Intel Core Ultra~7~155H (16 cores, 22 threads), 32~GB host RAM, and 15~GB allocated to Ubuntu on Windows Subsystem for Linux 2 (WSL2). We used Docker Desktop~4.36.0 / Engine~27.3.1 on November 27--28, 2026. We ran each database in sequence (Redis, MongoDB, Cassandra) and tested 3 nodes before 5. Each database container was capped at 2~CPUs and 2~GB of RAM. YCSB~0.17.0 ran in a separate uncapped Java~11 container on the same Docker bridge network (\texttt{tp2-net}).
+
+Table~\ref{tab:deploy} details the deployment. Cassandra nodes joined sequentially and used a 1~GB heap with a 256~MB young generation. Each repetition cleared the table or database, loaded 100\,000 records (10 fields of 100~bytes, about 100~MB of initial field payload), and ran 100\,000 operations with 16 client threads and no target rate. We report measurements from the run phase.
+
+\begin{table}[t]
+\centering
+\caption{Cluster Deployment Summary Under Uniform Container Resource Caps.}
+\label{tab:deploy}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.3cm}L{2.2cm}L{2.2cm}L{2.2cm}}
+\hline
+ & \textbf{MongoDB} & \textbf{Redis} & \textbf{Cassandra} \\
+\hline
+Image & \texttt{mongo:7.0} & \texttt{redis:7.4} & \texttt{cassandra:\allowbreak 5.0.9} \\
+Topology & Replica set \texttt{rs0}: 1 primary + $N{-}1$ secondaries & 1 master + $N{-}1$ replicas & Masterless ring, $N$ equal nodes \\
+Replication factor & $N$ (all members) & $N$ (all nodes) & Keyspace RF $=N$ \\
+Write ack. & \texttt{w=majority} & Master reply, async. replication & \texttt{QUORUM} \\
+Read consist. & Primary (\texttt{local} default) & Master only & \texttt{QUORUM} \\
+Persistence & Journal, 1~GB oplog cap & None (RDB / AOF off) & Commit log (periodic), 1~GB heap, auto-snapshots off \\
+Wipe between reps & \texttt{drop\allowbreak Database} & \texttt{FLUSHALL} & \texttt{TRUNCATE} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Workloads}
+Table~\ref{tab:workloads} summarizes core workloads A--E~\cite{ycsbCoreWorkloads} and our custom workload with representative production examples. YCSB defaults apply throughout: Zipfian key distributions for A, B, C, and E (with uniform scan lengths of 1--100 records for E), and \texttt{latest} key distributions for D and our custom workload.
+
+\begin{table}[t]
+\centering
+\caption{Evaluated YCSB Workloads, Key Distributions, and Real-World Examples.}
+\label{tab:workloads}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.05cm}L{3.5cm}L{0.9cm}L{2.45cm}}
+\hline
+ & \textbf{Operation mix} & \textbf{Dist.} & \textbf{Real-world example} \\
+\hline
+A & 50\% read, 50\% update & zipfian & User session store updating active state \\
+B & 95\% read, 5\% update & zipfian & E-commerce product catalog with rare edits \\
+C & 100\% read & zipfian & Read-only user profile lookup service \\
+D & 95\% read (latest), 5\% insert & latest & Social media timeline serving newest posts \\
+E & 95\% scan (1--100), 5\% insert & zipfian & Fetching a subset of posts in a thread \\
+Custom & IoT telemetry: 93\% insert, 6\% read (latest), 1\% scan (1--20) & latest & Factory sensor ingestion with live dashboards \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Quantified Usage Scenario and Custom Workload}
+Our factory telemetry scenario has 3\,000 sensors reporting every 5~s (600 inserts/s), 40 dashboards refreshing once per second (40 reads/s), and eight analysts requesting up to 20 observations every 2~s (4 scans/s). We round this 644~ops/s mix to \textbf{93\% insert, 6\% read, and 1\% scan}, with a \texttt{latest} key distribution and uniform requested scan lengths of 1--20. The workload models the operation mix and preference for recent keys. Per-sensor time-window queries and the 644~ops/s arrival rate would require separate application-level tests.
+
+\subsection{Statistical Methodology}
+We ran 10 repetitions in each of 36 cells and report means with 95\% Student-$t$ intervals. Each reported p95 or p99 averages the ten run-level percentiles. For differences in mean throughput (5 nodes minus 3), we use exploratory two-sided Welch intervals at 95\% per pair. We also apply Holm's correction across the 18 Welch tests at a family-wise level of 5\%. Welch allows unequal variances and assumes independent repetitions.
+
+\subsection{Experimental Results}
+\label{sec:results}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.80\textwidth]{figures/fig_throughput.pdf}
+\caption{Mean throughput per workload across ten repetitions with 95\% confidence intervals and independent $y$-scales.}
+\label{fig:throughput}
+\end{figure*}
+
+\input{tables/throughput.tex}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.80\textwidth]{figures/fig_latency_avg.pdf}
+\caption{Average operation latency across workloads on a logarithmic scale with mean markers and 95\% confidence intervals.}
+\label{fig:latency-avg}
+\end{figure*}
+
+Fig.~\ref{fig:throughput} and Table~\ref{tab:throughput} summarize throughput by cell, and Fig.~\ref{fig:latency-avg} shows latency by operation. The Appendix reports individual run values and p99 results. Among 360 run-phase logs, two Cassandra 5-node IoT runs each reported one failed insert. The failed inserts took 2.016 and 2.029~s, consistent with Cassandra's default 2~s write request timeout~\cite{cassandraConfig509}. We kept both runs. Excluding them would change that cell's mean from 1\,981 to 1\,963~ops/s and preserve its throughput rank.
+
+\section{Discussion of Results}
+\label{sec:discussion}
+
+\subsection{Read-Dominated Workloads (B, C, D)}
+The mean throughput order supports H1 at both node counts. At 3 nodes, Redis delivered 30\,922--43\,342~ops/s, MongoDB 4\,737--7\,116~ops/s, and Cassandra 2\,164--2\,664~ops/s. Average read latency was 0.36--0.49~ms for Redis, 1.15--2.16~ms for MongoDB, and 5.63--7.37~ms for Cassandra. Redis and MongoDB read from their primaries. Cassandra's \texttt{QUORUM} requires two replica responses at 3 nodes and three at 5. This difference is a plausible contributor to Cassandra's higher latency. The measured client latency combines network, server, and driver costs. We did not measure cache residency or server-side time by component.
+
+\subsection{Write-Heavy and Scan Workloads (A, IoT, E)}
+The throughput ranking supports H2 at both node counts. On workload A at 3 nodes, Cassandra delivered 2\,571~ops/s and MongoDB 1\,547~ops/s, with mean update latencies of 4.28 and 19.37~ms, respectively. On IoT, Cassandra delivered 2\,519~ops/s and MongoDB 994~ops/s. This ordering is consistent with their different write paths and sync guarantees. Their individual effects remain unmeasured.
+
+On 3 nodes, moving from A to IoT raised the Cassandra-to-MongoDB throughput ratio from 1.66 to 2.53 and reduced the Redis-to-Cassandra ratio from 13.60 to 4.96. On 5 nodes the corresponding ratios changed from 3.25 to 3.64 and from 10.11 to 4.75. Both comparisons support H5. Redis inserts issue \texttt{HMSET} and \texttt{ZADD}, whereas an update issues \texttt{HMSET} alone~\cite{ycsbSource017}. This extra command is one plausible contributor, alongside the different operation mix and key distribution.
+
+Workload E followed the H3 ranking at both node counts, and Redis throughput was lower than on A--D. At 3 nodes MongoDB achieved 2\,982~ops/s with a mean scan latency of 3.11~ms. Redis achieved 862~ops/s and 19.39~ms, and Cassandra 579~ops/s and 28.39~ms. The MongoDB binding orders by \texttt{\_id}, and the Cassandra binding scans a token range. Redis looks up hash scores in a sorted set and requests each returned record separately~\cite{ycsbSource017}. These different access paths and scan orders limit what E can say about equivalent application-level range queries.
+
+\subsection{Adding Replicas on One Host}
+Mean throughput fell in all 18 pairs, supporting H4 descriptively. Averaging the six workload percentage changes for each engine gives declines of 39.6\% for MongoDB, 21.9\% for Redis, and 13.9\% for Cassandra. Fifteen individual 95\% Welch intervals excluded zero, and 11 differences met the Holm-adjusted threshold. The three individual intervals including zero were MongoDB C ($-1\,381 \pm 1\,798$~ops/s), Redis D ($-3\,573 \pm 5\,586$~ops/s), and Cassandra C ($-198 \pm 277$~ops/s). The appendix lists all 18 intervals and the Holm-adjusted p-values.
+
+For MongoDB A, mean update latency increased from 19.37 to 44.95~ms, and mean run-level p95 increased from 36.29 to 251.60~ms. The larger majority (three acknowledgments instead of two) may contribute to this increase. On read-only Redis C, mean throughput still fell 16.9\%. With per-container caps, the nominal cluster allowances rose from 6 to 10 CPUs and from 6 to 10~GB of RAM on the same host. Node count, replication, resource demand, and run order varied together. Ferreira et al.~\cite{ferreira2024consistency} found lower MongoDB write throughput when they changed the acknowledgment rule at fixed cluster size, a complementary experiment.
+
+\subsection{Limitations and Deployment Implications}
+We observed throughput as low as 1\,277~ops/s in MongoDB 5-node C against a median of 7\,024~ops/s. Fixed run order, co-located containers, and an uncapped load generator leave open contributions from time-dependent host load or scheduling. The small initial dataset and 2.2--290~s runs limit conclusions about sustained ingestion, working sets larger than memory, and steady-state compaction. We collected the reported runs on the test laptop after disk exhaustion halted an earlier macOS attempt.
+
+On IoT, three-node Cassandra reached 2\,519~ops/s with a mean insert latency of 5.62~ms. Five-node MongoDB averaged 544~ops/s, with a 95\% interval of 364--724~ops/s that includes the scenario's 644~ops/s demand. These measurements are from a fixed-concurrency benchmark. Evaluating Cassandra for ingestion and Redis for caching would require per-sensor queries, tail latency at the target rate, and data-loss measurements after faults. Redis ran without persistence and Cassandra used periodic commit-log synchronization, so durability differs across the measured configurations.
+
+\section{Conclusion}
+\label{sec:conclusion}
+In the tested single-host deployments, Redis had the highest throughput on A--D and IoT, MongoDB led the scan-heavy E workload, and Cassandra exceeded MongoDB on both write-heavy mixes. Mean throughput fell in every 3-to-5-node comparison. A multi-host follow-up should randomize run order, measure CPU and disk activity, and compare settings with matched durability.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

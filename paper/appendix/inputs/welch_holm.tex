@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\caption{Exploratory 3-to-5-Node Welch Throughput Comparisons and Holm-Adjusted $p$-Values}
+\label{tab:welch-holm}
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{Database} & \textbf{Workload} & \textbf{3-Node Mean} & \textbf{5-Node Mean} & \textbf{Difference ($\Delta$)} & \textbf{95\% Welch CI} & \textbf{Holm-adj.\ $p$} \\
+ & & (ops/s) & (ops/s) & (ops/s) & (ops/s) & \\
+\midrule
+MongoDB & A & 1\,547 & 694 & $-$853 (-55.1\%) & [$-$1\,009, $-$697] & \textbf{$<0.0001$} \\
+ & B & 4\,737 & 3\,007 & $-$1\,729 (-36.5\%) & [$-$2\,783, $-$676] & \textbf{0.0365} \\
+ & C & 7\,116 & 5\,735 & $-$1\,381 (-19.4\%) & [$-$3\,179, $+$416]\,$^{\dagger}$ & 0.3517 \\
+ & D & 5\,510 & 3\,535 & $-$1\,975 (-35.8\%) & [$-$2\,947, $-$1\,002] & \textbf{0.0155} \\
+ & E & 2\,982 & 1\,629 & $-$1\,353 (-45.4\%) & [$-$1\,950, $-$756] & \textbf{0.0078} \\
+ & Custom (IoT) & 994 & 544 & $-$450 (-45.2\%) & [$-$710, $-$190] & \textbf{0.0214} \\
+\midrule
+Redis & A & 34\,964 & 22\,790 & $-$12\,174 (-34.8\%) & [$-$17\,559, $-$6\,789] & \textbf{0.0054} \\
+ & B & 37\,003 & 26\,776 & $-$10\,227 (-27.6\%) & [$-$17\,464, $-$2\,990] & 0.0734 \\
+ & C & 43\,342 & 35\,997 & $-$7\,345 (-16.9\%) & [$-$13\,679, $-$1\,011] & 0.1370 \\
+ & D & 30\,922 & 27\,349 & $-$3\,573 (-11.6\%) & [$-$9\,158, $+$2\,013]\,$^{\dagger}$ & 0.3517 \\
+ & E & 862 & 727 & $-$135 (-15.6\%) & [$-$193, $-$76] & \textbf{0.0066} \\
+ & Custom (IoT) & 12\,497 & 9\,410 & $-$3\,087 (-24.7\%) & [$-$4\,732, $-$1\,442] & \textbf{0.0139} \\
+\midrule
+Cassandra & A & 2\,571 & 2\,254 & $-$317 (-12.3\%) & [$-$571, $-$63] & 0.1040 \\
+ & B & 2\,164 & 1\,835 & $-$329 (-15.2\%) & [$-$631, $-$27] & 0.1417 \\
+ & C & 2\,478 & 2\,281 & $-$198 (-8.0\%) & [$-$475, $+$80]\,$^{\dagger}$ & 0.3517 \\
+ & D & 2\,664 & 2\,389 & $-$275 (-10.3\%) & [$-$454, $-$97] & \textbf{0.0372} \\
+ & E & 579 & 486 & $-$94 (-16.2\%) & [$-$149, $-$39] & \textbf{0.0305} \\
+ & Custom (IoT) & 2\,519 & 1\,981 & $-$538 (-21.4\%) & [$-$791, $-$285] & \textbf{0.0056} \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+\begin{minipage}{0.96\textwidth}
+\footnotesize\textit{Notes:} Negative values indicate lower mean throughput at 5~nodes than at 3~nodes ($n_3 = n_5 = 10$ per cell). Unadjusted two-sided 95\% Welch $t$-intervals use Satterthwaite degrees of freedom ($\nu \in [9.0, 17.8]$); 15 of 18 intervals exclude~0, while the 3 intervals marked $^{\dagger}$ (MongoDB~C, Redis~D, Cassandra~C) include~0. Bold entries in the rightmost column denote statistical significance after Holm--Bonferroni adjustment across all 18 tests at family-wise $\alpha = 0.05$ (11 of 18 tests).
+\end{minipage}
+\end{table}

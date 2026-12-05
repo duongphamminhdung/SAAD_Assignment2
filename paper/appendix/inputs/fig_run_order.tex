@@ -1,0 +1,53 @@
+\begin{figure}[ht!]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 3, horizontal sep=1.7cm, vertical sep=1.25cm},
+  width=0.44\textwidth, height=3.65cm,
+  xmin=0.6, xmax=10.4,
+  xtick={1,2,3,4,5,6,7,8,9,10},
+  ymajorgrids=true, grid style={dashed, gray!25},
+  scaled y ticks=false,
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/set thousands separator={\,}, font=\scriptsize},
+  xticklabel style={font=\scriptsize},
+  label style={font=\scriptsize},
+  title style={font=\scriptsize\bfseries, yshift=-1mm},
+  legend columns=3,
+  legend style={font=\scriptsize, draw=gray!40, fill=white, /tikz/every even column/.append style={column sep=0.35cm}},
+]
+\nextgroupplot[title={MongoDB 5-Node: Workload C}, ymin=-700, ytick={0,2000,4000,6000,8000}, ymax=9174, ylabel={Throughput (ops/s)}, legend to name=runorderlegend]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {7116.2};
+\addlegendentry{3-node mean}
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {7023.6};
+\addlegendentry{5-node median}
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,4649.4) (2,7558.0) (3,7056.2) (4,7488.4) (5,7131.1) (6,1470.8) (7,5750.1) (8,1276.6) (9,6991.1) (10,7977.7)};
+\addlegendentry{5-node per-run throughput}
+\node[anchor=north, yshift=-1pt, font=\tiny, red!70!black] at (axis cs:6,1470.8) {1\,471};
+\node[anchor=north, yshift=-1pt, font=\tiny, red!70!black] at (axis cs:8,1276.6) {1\,277};
+\nextgroupplot[title={MongoDB 5-Node: Workload B}, ymin=0, ymax=5704]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {4736.6};
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {3324.0};
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,3256.4) (2,4804.5) (3,1120.4) (4,1142.8) (5,3496.7) (6,3241.8) (7,4959.8) (8,1108.6) (9,3550.1) (10,3391.7)};
+\nextgroupplot[title={MongoDB 5-Node: Workload E}, ymin=0, ymax=3429, ylabel={Throughput (ops/s)}]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {2981.8};
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {1532.2};
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,2083.6) (2,991.4) (3,2283.3) (4,2793.3) (5,910.9) (6,856.4) (7,2691.1) (8,2073.1) (9,786.4) (10,818.4)};
+\nextgroupplot[title={Redis 5-Node: Workload D}, ymin=0, ymax=40308]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {30922.1};
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {29084.7};
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,20012.0) (2,17214.7) (3,23293.7) (4,33545.8) (5,25994.3) (6,20247.0) (7,32175.0) (8,32658.4) (9,35050.8) (10,33300.0)};
+\nextgroupplot[title={Redis 5-Node: Workload B}, ymin=0, ymax=43544, ylabel={Throughput (ops/s)}, xlabel={Repetition (run order)}]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {37002.6};
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {27642.2};
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,17771.5) (2,15987.2) (3,37864.4) (4,17211.7) (5,15044.4) (6,35958.3) (7,36469.7) (8,36166.4) (9,34258.3) (10,21026.1)};
+\nextgroupplot[title={Cassandra 5-Node: Workload C}, ymin=0, ymax=3195, xlabel={Repetition (run order)}]
+\addplot[gray!75, dashed, thick, domain=0.6:10.4] {2478.1};
+\addplot[orange!85!black, densely dotted, thick, domain=0.6:10.4] {2327.6};
+\addplot[blue!75!black, thick, mark=*, mark size=1.6pt] coordinates {(1,1747.8) (2,2012.6) (3,1851.9) (4,2590.9) (5,2346.0) (6,2309.3) (7,2701.5) (8,2778.2) (9,2096.6) (10,2370.8)};
+\end{groupplot}
+\end{tikzpicture}
+\\[2mm]
+\pgfplotslegendfromname{runorderlegend}
+\caption{Throughput by execution order across high-variance 5-node configurations. Dashed gray lines mark the 3-node mean and dotted orange lines mark the 5-node median.}
+\label{fig:run-order}
+\end{figure}
